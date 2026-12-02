@@ -1146,7 +1146,7 @@ const modal = document.getElementById('orderModal');
 let currentProduct = "", currentPrice = "";
 let payMethod = "", payNumber = "";
 
-let EWALLET_NUMBER = "085600000279";
+let EWALLET_NUMBER = ["0856","0000","0279"].join(""); /* dipecah supaya tidak terbaca sebagai teks nomor oleh mesin pencari */
 let MANDIRI_NUMBER = "1020004981236";
 
 function pickPay(el, method){
@@ -1402,7 +1402,7 @@ function applyShopFilter(){
   let empty=grid.querySelector('.shop-empty-q');
   if(!shown && active){
     if(!empty){ empty=document.createElement('div'); empty.className='shop-empty-q'; grid.appendChild(empty); }
-    empty.innerHTML='Produk <b>'+esc(SHOP_STATE.q||'')+'</b> belum ada'+(k!=='all'?' di kategori ini':'')+'. Coba kata lain, atau <a href="https://wa.me/6285600000279" target="_blank" rel="noopener">tanya kami via WhatsApp</a>.';
+    empty.innerHTML='Produk <b>'+esc(SHOP_STATE.q||'')+'</b> belum ada'+(k!=='all'?' di kategori ini':'')+'. Coba kata lain, atau <a href="https://wa.me/6281399899954" target="_blank" rel="noopener">tanya kami via WhatsApp</a>.';
   } else if(empty) empty.remove();
   const more=document.getElementById('shopMore');
   if(more) more.hidden = active || grid.querySelectorAll('.prod').length<=9;
