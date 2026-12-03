@@ -572,6 +572,25 @@ footer .pay b{color:#fff;font-weight:600}
 @media(max-width:1000px){.gz-paket-grid{grid-template-columns:repeat(2,1fr)}.gz-bukti-grid{grid-template-columns:repeat(2,1fr)}.gz-about{grid-template-columns:1fr}}
 @media(max-width:600px){.gz-paket-grid,.gz-bukti-grid{grid-template-columns:1fr}.gz-price{font-size:27px}}
 </style>
+
+<style>
+/* ===== Tab paket & harga ===== */
+.gz-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 28px}
+.gz-tabs button{font:inherit;font-size:15px;font-weight:700;padding:11px 22px;border-radius:999px;border:1.5px solid var(--line);background:var(--white);color:var(--text);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.gz-tabs button:hover{border-color:var(--text)}
+.gz-tabs button[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+[data-tema="gelap"] .gz-tabs button[aria-selected="true"]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.gz-panel[hidden]{display:none}
+.gz-panel-intro{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 30px;font-size:16.5px}
+.gz-paket-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gz-card .gz-sub{min-height:2.7em}
+.gz-addons{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:22px}
+.gz-addons div{background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 16px}
+.gz-addons b{display:block;font-size:18px;letter-spacing:-.01em}
+.gz-addons span{font-size:14px;color:var(--muted)}
+@media(max-width:1000px){.gz-paket-grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.gz-paket-grid.three{grid-template-columns:1fr}.gz-tabs{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.gz-tabs button{flex:0 0 auto}}
+</style>
 </head>
 <body>
 <div id="scrollbar"></div>
@@ -751,40 +770,39 @@ footer .pay b{color:#fff;font-weight:600}
 </section>
 
 <!-- ================= PAKET & HARGA ================= -->
-<!-- HARGA: Chatbot WhatsApp dan Konten Medsos 30 Hari mengikuti daftar produk di halaman ini. Isi harga Otomasi Toko Online jika sudah ditentukan. -->
+<!-- HARGA: dikelompokkan per kategori (tab). Ubah angka langsung di kartu masing-masing. Paket Konten Medsos di products.json perlu disamakan dengan paket Tumbuh. -->
 <section id="paket" class="block" style="padding-top:0">
   <div class="wrap">
     <div class="section-head center reveal">
       <span class="eyebrow">Paket &amp; harga</span>
-      <h2>Mulai dari yang paling sederhana</h2>
-      <p>Pilih paket yang paling dekat dengan kebutuhan Anda. Harga final menyesuaikan ruang lingkup, dan konsultasi awal gratis.</p>
+      <h2>Pilih paket yang pas untuk usaha Anda</h2>
+      <p>Konten media sosial, chatbot WhatsApp, dan aplikasi buatan AI. Harga final menyesuaikan ruang lingkup, dan konsultasi awal gratis.</p>
     </div>
-    <div class="gz-paket-grid">
-      <div class="gz-card reveal">
-        <h3>Chatbot WhatsApp</h3><div class="gz-sub">AI Agent auto-reply 24/7</div>
-        <div class="gz-price">Rp750.000</div><div class="gz-price-note">mulai dari, setup + support</div>
-        <ul><li>Balas pesan pelanggan otomatis 24/7</li><li>Setup lengkap oleh kami</li><li>Support setelah pemasangan</li></ul>
-        <a href="https://wa.me/6281399899954?text=Halo%20Gozali%20Corp%2C%20saya%20tertarik%20paket%20Chatbot%20WhatsApp%20%28AI%20Agent%20auto-reply%29." target="_blank" rel="noopener" class="btn btn-line-dark">Tanya Chatbot WhatsApp</a>
-      </div>
-      <div class="gz-card reveal gz-hot"><span class="gz-tag">Untuk UMKM</span>
-        <h3>Otomasi Toko Online</h3><div class="gz-sub">Chat, pesanan, tagihan, laporan</div>
-        <div class="gz-price gz-txt">Sesuai kebutuhan</div><div class="gz-price-note">penawaran tertulis setelah konsultasi</div>
-        <ul><li>Balasan chat otomatis</li><li>Pencatatan pesanan</li><li>Tagihan dan link bayar (QRIS, e-wallet)</li><li>Laporan harian ke HP</li></ul>
-        <a href="https://wa.me/6281399899954?text=Halo%20Gozali%20Corp%2C%20saya%20tertarik%20otomasi%20toko%20online%20%28chat%2C%20pesanan%2C%20tagihan%2C%20laporan%29." target="_blank" rel="noopener" class="btn btn-gold">Konsultasi Otomasi Toko</a>
-      </div>
-      <div class="gz-card reveal">
-        <h3>Konten Medsos 30 Hari</h3><div class="gz-sub">Konten sebulan penuh</div>
-        <div class="gz-price">Rp1,5 juta</div><div class="gz-price-note">per proyek</div>
-        <ul><li>Desain, reels, dan caption</li><li>Jadwal posting siap tayang</li><li>Disesuaikan dengan brand Anda</li></ul>
-        <a href="https://wa.me/6281399899954?text=Halo%20Gozali%20Corp%2C%20saya%20tertarik%20Paket%20Konten%20Medsos%2030%20Hari." target="_blank" rel="noopener" class="btn btn-line-dark">Pesan Paket Konten</a>
-      </div>
-      <div class="gz-card reveal">
-        <h3>Perusahaan</h3><div class="gz-sub">Solusi IT dan integrasi</div>
-        <div class="gz-price gz-txt">Sesuai kebutuhan</div><div class="gz-price-note">penawaran resmi (RFQ)</div>
-        <ul><li>Integrasi API dan otomasi internal</li><li>Kontrak maintenance dan keamanan data</li><li>Penawaran tertulis</li></ul>
-        <a href="https://wa.me/6281399899954?text=Halo%20Gozali%20Corp%2C%20saya%20ingin%20meminta%20penawaran%20resmi%20%28RFQ%29." target="_blank" rel="noopener" class="btn btn-line-dark">Minta penawaran</a>
-      </div>
+    <div class="gz-tabs" role="tablist" aria-label="Kategori paket">
+      <button type="button" role="tab" id="tab-konten" aria-controls="panel-konten" aria-selected="true" data-tab="konten">Konten Sosmed</button>
+      <button type="button" role="tab" id="tab-chatbot" aria-controls="panel-chatbot" aria-selected="false" tabindex="-1" data-tab="chatbot">Chatbot &amp; Otomasi</button>
+      <button type="button" role="tab" id="tab-app" aria-controls="panel-app" aria-selected="false" tabindex="-1" data-tab="app">Aplikasi AI</button>
     </div>
+
+    <div class="gz-panel" role="tabpanel" id="panel-konten" aria-labelledby="tab-konten">
+      <p class="gz-panel-intro">Akun Instagram, TikTok, dan platform lain tetap aktif tanpa Anda harus memikirkan ide, desain, dan jadwal posting.</p>
+      <div class="gz-paket-grid"><div class="gz-card reveal"><h3>Rintisan</h3><div class="gz-sub">Akun mulai hidup, 1 platform</div><div class="gz-price">Rp1.200.000</div><div class="gz-price-note">per bulan</div><ul><li>12 desain feed atau carousel</li><li>1 platform (Instagram atau Facebook)</li><li>Caption dan hashtag</li><li>Jadwal posting 1 bulan</li><li>1 kali revisi per konten</li></ul><a href="https://wa.me/6281399899954?text=Halo%20Gozali%20Corp%2C%20saya%20tertarik%20paket%20konten%20Rintisan%20%28Rp1.200.000/bulan%29." target="_blank" rel="noopener" class="btn btn-line-dark" data-pkg="paket konten Rintisan (Rp1.200.000/bulan)" data-price="Rp1.200.000/bulan">Pilih Rintisan</a></div><div class="gz-card reveal gz-hot"><span class="gz-tag">Paling banyak dipilih</span><h3>Tumbuh</h3><div class="gz-sub">30 hari konten, Instagram dan TikTok</div><div class="gz-price">Rp2.500.000</div><div class="gz-price-note">per bulan</div><ul><li>20 desain feed atau carousel</li><li>8 reels atau video TikTok</li><li>Instagram dan TikTok</li><li>Caption, hashtag, jadwal posting</li><li>2 kali revisi per konten</li></ul><a href="https://wa.me/6281399899954?text=Halo%20Gozali%20Corp%2C%20saya%20tertarik%20paket%20konten%20Tumbuh%20%28Rp2.500.000/bulan%29." target="_blank" rel="noopener" class="btn btn-gold" data-pkg="paket konten Tumbuh (Rp2.500.000/bulan)" data-price="Rp2.500.000/bulan">Pilih Tumbuh</a></div><div class="gz-card reveal"><h3>Pro</h3><div class="gz-sub">Jangkau lebih banyak platform</div><div class="gz-price">Rp4.500.000</div><div class="gz-price-note">per bulan</div><ul><li>30 desain feed atau carousel</li><li>16 reels atau video pendek</li><li>Instagram, TikTok, Facebook</li><li>Riset ide konten dan hashtag</li><li>Laporan performa bulanan</li><li>2 kali revisi per konten</li></ul><a href="https://wa.me/6281399899954?text=Halo%20Gozali%20Corp%2C%20saya%20tertarik%20paket%20konten%20Pro%20%28Rp4.500.000/bulan%29." target="_blank" rel="noopener" class="btn btn-line-dark" data-pkg="paket konten Pro (Rp4.500.000/bulan)" data-price="Rp4.500.000/bulan">Pilih Pro</a></div><div class="gz-card reveal"><h3>Penuh</h3><div class="gz-sub">Produksi, posting, dan interaksi diurus</div><div class="gz-price">Rp7.500.000</div><div class="gz-price-note">per bulan</div><ul><li>30 desain dan 24 video pendek</li><li>Instagram, TikTok, Facebook, Threads, YouTube Shorts</li><li>Posting otomatis terjadwal</li><li>Balas komentar dan DM umum</li><li>Laporan dan strategi bulanan</li></ul><a href="https://wa.me/6281399899954?text=Halo%20Gozali%20Corp%2C%20saya%20tertarik%20paket%20konten%20Penuh%20%28Rp7.500.000/bulan%29." target="_blank" rel="noopener" class="btn btn-line-dark" data-pkg="paket konten Penuh (Rp7.500.000/bulan)" data-price="Rp7.500.000/bulan">Pilih Penuh</a></div></div>
+      <div class="gz-addons"><div><b>Rp150.000</b><span>Video pendek tambahan, per video</span></div><div><b>Rp75.000</b><span>Desain carousel tambahan, per desain</span></div><div><b>Rp150.000</b><span>Cover highlight Instagram, 6 desain</span></div><div><b>Rp500.000</b><span>Setup posting otomatis, sekali bayar</span></div></div>
+      <p class="gz-fine">Bahan seperti foto produk dan logo dikirim lewat WhatsApp atau Google Drive. Biaya iklan (ads) tidak termasuk. Paket berjalan bulanan dan bisa naik atau turun di bulan berikutnya.</p>
+    </div>
+
+    <div class="gz-panel" role="tabpanel" id="panel-chatbot" aria-labelledby="tab-chatbot" hidden>
+      <p class="gz-panel-intro">Pelanggan dijawab saat itu juga, pesanan tercatat, dan tagihan terkirim tanpa Anda menunggu di depan HP.</p>
+      <div class="gz-paket-grid three"><div class="gz-card reveal"><h3>Chatbot WhatsApp</h3><div class="gz-sub">AI Agent auto-reply 24/7</div><div class="gz-price">Rp750.000</div><div class="gz-price-note">mulai dari, setup + support 30 hari</div><ul><li>Balas pesan pelanggan otomatis 24/7</li><li>Jawaban stok, harga, jam buka, alamat</li><li>Katalog produk atau jasa</li><li>Alihkan ke admin untuk kasus rumit</li><li>Setup lengkap oleh kami</li></ul><a href="https://wa.me/6281399899954?text=Halo%20Gozali%20Corp%2C%20saya%20tertarik%20paket%20Chatbot%20WhatsApp%20Dasar%20%28mulai%20Rp750.000%29." target="_blank" rel="noopener" class="btn btn-line-dark" data-pkg="paket Chatbot WhatsApp Dasar (mulai Rp750.000)" data-price="mulai Rp750.000">Pilih Chatbot Dasar</a></div><div class="gz-card reveal gz-hot"><span class="gz-tag">Untuk UMKM</span><h3>Otomasi Toko Online</h3><div class="gz-sub">Chat, pesanan, tagihan, laporan</div><div class="gz-price">Rp2.500.000</div><div class="gz-price-note">mulai dari, setup + support 30 hari</div><ul><li>Semua isi paket Chatbot Dasar</li><li>Pencatatan pesanan otomatis</li><li>Tagihan dan link bayar (QRIS, e-wallet)</li><li>Hitung ongkir</li><li>Laporan harian ke HP pemilik</li></ul><a href="https://wa.me/6281399899954?text=Halo%20Gozali%20Corp%2C%20saya%20tertarik%20paket%20Otomasi%20Toko%20Online%20%28mulai%20Rp2.500.000%29." target="_blank" rel="noopener" class="btn btn-gold" data-pkg="paket Otomasi Toko Online (mulai Rp2.500.000)" data-price="mulai Rp2.500.000">Pilih Otomasi Toko</a></div><div class="gz-card reveal"><h3>Chatbot Bisnis</h3><div class="gz-sub">Banyak alur, banyak tim</div><div class="gz-price gz-txt">Sesuai kebutuhan</div><div class="gz-price-note">penawaran tertulis setelah konsultasi</div><ul><li>Beberapa nomor dan tim admin</li><li>Integrasi API dan sistem yang ada</li><li>Dashboard percakapan dan laporan</li><li>Pelatihan tim dan dukungan berkelanjutan</li></ul><a href="https://wa.me/6281399899954?text=Halo%20Gozali%20Corp%2C%20saya%20tertarik%20paket%20Chatbot%20Bisnis%20%28minta%20penawaran%29." target="_blank" rel="noopener" class="btn btn-line-dark" data-pkg="paket Chatbot Bisnis (minta penawaran)" data-price="">Minta penawaran</a></div></div>
+      <p class="gz-fine">Perawatan bulanan (pembaruan jawaban dan pemantauan) mulai Rp300.000. Biaya layanan pihak ketiga, misalnya WhatsApp Business API, server, dan pemakaian AI, dijelaskan di penawaran sebelum Anda setuju.</p>
+    </div>
+
+    <div class="gz-panel" role="tabpanel" id="panel-app" aria-labelledby="tab-app" hidden>
+      <p class="gz-panel-intro">Aplikasi dibuat dengan bantuan AI untuk menulis dan menguji kode, lalu kami periksa manual sebelum diserahkan. Hasilnya lebih cepat dan biayanya lebih ringan dari pengembangan konvensional.</p>
+      <div class="gz-paket-grid three"><div class="gz-card reveal"><h3>Mini app</h3><div class="gz-sub">Satu fungsi yang langsung terasa manfaatnya</div><div class="gz-price">Rp3.500.000</div><div class="gz-price-note">estimasi 5 sampai 10 hari kerja</div><ul><li>Form pesanan, booking, atau katalog online</li><li>Data masuk ke Google Sheets atau WhatsApp</li><li>Tampil rapi di HP dan komputer</li><li>Bantuan setup domain dan hosting</li></ul><a href="https://wa.me/6281399899954?text=Halo%20Gozali%20Corp%2C%20saya%20tertarik%20aplikasi%20AI%20paket%20Mini%20app%20%28Rp3.500.000%29." target="_blank" rel="noopener" class="btn btn-line-dark" data-pkg="aplikasi AI paket Mini app (Rp3.500.000)" data-price="Rp3.500.000">Pilih Mini app</a></div><div class="gz-card reveal gz-hot"><span class="gz-tag">Paling fleksibel</span><h3>Web app</h3><div class="gz-sub">Sistem kecil dengan login, data, dan fitur AI</div><div class="gz-price">Rp9.000.000</div><div class="gz-price-note">mulai dari, estimasi 3 sampai 5 minggu</div><ul><li>Login pengguna dan hak akses</li><li>Database dan dashboard laporan</li><li>Fitur AI: jawab pertanyaan, ringkas data, buat konten</li><li>Notifikasi WhatsApp atau email</li><li>Dokumentasi dan pelatihan singkat</li></ul><a href="https://wa.me/6281399899954?text=Halo%20Gozali%20Corp%2C%20saya%20tertarik%20aplikasi%20AI%20paket%20Web%20app%20%28mulai%20Rp9.000.000%29." target="_blank" rel="noopener" class="btn btn-gold" data-pkg="aplikasi AI paket Web app (mulai Rp9.000.000)" data-price="mulai Rp9.000.000">Pilih Web app</a></div><div class="gz-card reveal"><h3>Sistem kustom dan IT perusahaan</h3><div class="gz-sub">Sesuai alur kerja perusahaan atau instansi</div><div class="gz-price">Rp20.000.000</div><div class="gz-price-note">mulai dari, setelah analisis kebutuhan</div><ul><li>Analisis proses dan rancangan sistem</li><li>Integrasi API dan aplikasi mobile bila perlu</li><li>Keamanan, cadangan data, dan maintenance</li><li>Penawaran resmi tertulis (RFQ)</li></ul><a href="https://wa.me/6281399899954?text=Halo%20Gozali%20Corp%2C%20saya%20tertarik%20sistem%20kustom%20dan%20IT%20perusahaan." target="_blank" rel="noopener" class="btn btn-line-dark" data-pkg="sistem kustom dan IT perusahaan" data-price="mulai Rp20.000.000">Minta penawaran resmi (RFQ)</a></div></div>
+      <p class="gz-fine">Estimasi waktu dan biaya final ditulis di penawaran. Hosting, domain, dan biaya layanan pihak ketiga dihitung terpisah.</p>
+    </div>
+
     <p class="gz-fine">Produk digital (e-book, template, skrip) ada di <a href="#shop" style="font-weight:700;text-decoration:underline">etalase</a>. Butuh yang lain? <a href="https://wa.me/6281399899954?text=Halo%20Gozali%20Corp%2C%20saya%20ingin%20konsultasi%20gratis." target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline">Konsultasi gratis</a>.</p>
   </div>
 </section>
@@ -926,6 +944,8 @@ footer .pay b{color:#fff;font-weight:600}
       <details><summary>Apakah ada revisi?</summary><p>Ya. Jumlah dan batas revisi dituliskan di penawaran sebelum pekerjaan dimulai.</p></details>
       <details><summary>Bagaimana cara membayar?</summary><p>QRIS (semua aplikasi), e-wallet (DANA, OVO, GoPay, LinkAja), dan transfer bank Mandiri. Banyak produk digital bisa dibayar otomatis lewat Lynk dan file langsung terkirim.</p></details>
       <details><summary>Bagaimana kalau file produk rusak atau tidak bisa dibuka?</summary><p>Hubungi CS WhatsApp. Kami bantu kirim ulang file atau mencari solusinya. Ketentuan lengkap ada di bagian Kebijakan di bawah.</p></details>
+      <details><summary>Apakah harga paket konten sudah termasuk biaya iklan?</summary><p>Belum. Paket konten mencakup produksi dan jadwal posting. Biaya iklan (Meta Ads atau TikTok Ads) dibayar langsung ke platform, dan kami bisa membantu mengaturnya bila Anda butuh.</p></details>
+      <details><summary>Aplikasi yang dibuat dengan AI itu aman dan bisa diandalkan?</summary><p>AI kami pakai untuk mempercepat penulisan dan pengujian kode. Hasilnya tetap kami periksa dan uji manual sebelum diserahkan, dan penawaran menjelaskan fitur serta batas dukungan setelah serah terima.</p></details>
       <details><summary>Apakah data saya aman?</summary><p>Data yang Anda isi hanya dipakai untuk memproses pesanan dan konsultasi. Rinciannya ada di Kebijakan privasi di bawah.</p></details>
     </div>
   </div>
@@ -2321,7 +2341,10 @@ loadEdukasi().then(renderEdukasi);
     e.preventDefault(); e.stopPropagation();
     const rfq=$('rfqModal'); if(rfq && rfq.contains(a) && typeof rfqClose==='function') rfqClose();
     const nav=$('navLinks'); if(nav) nav.classList.remove('show');
-    if(/konsultasi/i.test(a.textContent||'')) open({intake:{keperluan:'Jasa / proyek custom'}});
+    const pkg=a.getAttribute('data-pkg');
+    if(pkg){ const pr=a.getAttribute('data-price'); const it={keperluan:'Jasa / proyek custom', layanan:pkg};
+      if(pr) it.budget='Sesuai paket ('+pr+')'; open({intake:it}); }
+    else if(/konsultasi/i.test(a.textContent||'')) open({intake:{keperluan:'Jasa / proyek custom'}});
     else open();
   }, true);
 
@@ -2435,6 +2458,29 @@ loadEdukasi().then(renderEdukasi);
     if(!GZ_BUKTI.length) bg.remove(); if(!GZ_TESTI.length) tg.remove();
     document.getElementById('bukti').hidden=false;
   }
+})();
+</script>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.gz-tabs [role="tab"]'));
+  if(!tabs.length) return;
+  function show(t,focus){
+    tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;
+      var p=document.getElementById(x.getAttribute('aria-controls')); if(p) p.hidden=!on;});
+    if(focus) t.focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t)});
+    t.addEventListener('keydown',function(e){
+      var n=null;
+      if(e.key==='ArrowRight') n=tabs[(i+1)%tabs.length];
+      if(e.key==='ArrowLeft') n=tabs[(i-1+tabs.length)%tabs.length];
+      if(n){e.preventDefault();show(n,true);}
+    });
+  });
+  var h=(location.hash||'').replace('#','');
+  var map={'paket-konten':'konten','paket-chatbot':'chatbot','paket-app':'app'};
+  if(map[h]){var t=document.getElementById('tab-'+map[h]); if(t){show(t); var s=document.getElementById('paket'); if(s) s.scrollIntoView();}}
 })();
 </script>
 </body>
