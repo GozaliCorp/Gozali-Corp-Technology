@@ -1236,25 +1236,113 @@
     "checkout_url": "https://gozalicorp.my.id/otomasi.html"
   },
   {
-    "nama": "Paket Konten Medsos 30 Hari",
+    "nama": "Paket Konten Medsos Rintisan",
     "kat": "Jasa",
-    "harga": "Rp 1.500.000",
+    "harga": "Rp1.500.000",
     "coret": "",
-    "desk": "Konten sebulan penuh: desain, reels, caption, dan jadwal posting siap tayang.",
+    "desk": "Akun mulai hidup, 1 platform. 12 desain feed atau carousel, 1 platform (Instagram atau Facebook), Caption dan hashtag.",
     "img": "",
     "emoji": "🎬",
-    "note": "Per proyek",
+    "note": "per bulan",
     "aksi": "Pesan"
   },
   {
-    "nama": "AI Agent Auto-Reply WhatsApp",
-    "kat": "AI",
-    "harga": "Rp 750.000",
+    "nama": "Paket Konten Medsos Tumbuh",
+    "kat": "Jasa",
+    "harga": "Rp3.500.000",
     "coret": "",
-    "desk": "Chatbot AI yang membalas pesan pelanggan otomatis 24/7, lengkap dengan setup.",
+    "desk": "30 hari konten, Instagram dan TikTok. 20 desain feed atau carousel, 8 reels atau video TikTok, Instagram dan TikTok.",
+    "img": "",
+    "emoji": "🎬",
+    "note": "per bulan",
+    "aksi": "Pesan"
+  },
+  {
+    "nama": "Paket Konten Medsos Pro",
+    "kat": "Jasa",
+    "harga": "Rp6.000.000",
+    "coret": "",
+    "desk": "Jangkau lebih banyak platform. 30 desain feed atau carousel, 16 reels atau video pendek, Instagram, TikTok, Facebook.",
+    "img": "",
+    "emoji": "🎬",
+    "note": "per bulan",
+    "aksi": "Pesan"
+  },
+  {
+    "nama": "Paket Konten Medsos Penuh",
+    "kat": "Jasa",
+    "harga": "Rp10.000.000",
+    "coret": "",
+    "desk": "Produksi, posting, dan interaksi diurus. 30 desain dan 24 video pendek, Instagram, TikTok, Facebook, Threads, YouTube Shorts, Posting otomatis terjadwal.",
+    "img": "",
+    "emoji": "🎬",
+    "note": "per bulan",
+    "aksi": "Pesan"
+  },
+  {
+    "nama": "Chatbot WhatsApp",
+    "kat": "AI",
+    "harga": "Rp1.000.000",
+    "coret": "",
+    "desk": "AI Agent auto-reply 24/7. Balas pesan pelanggan otomatis 24/7, Jawaban stok, harga, jam buka, alamat, Katalog produk atau jasa.",
     "img": "",
     "emoji": "🤖",
-    "note": "Setup + support",
+    "note": "setup sekali bayar + Rp350.000 per bulan",
+    "aksi": "Konsultasi"
+  },
+  {
+    "nama": "Otomasi Toko Online",
+    "kat": "AI",
+    "harga": "Rp5.000.000",
+    "coret": "",
+    "desk": "Chat, pesanan, tagihan, laporan. Semua isi paket Chatbot Dasar, Pencatatan pesanan otomatis, Tagihan dan link bayar (QRIS, e-wallet).",
+    "img": "",
+    "emoji": "🤖",
+    "note": "setup sekali bayar + Rp1.000.000 per bulan",
+    "aksi": "Konsultasi"
+  },
+  {
+    "nama": "Chatbot Bisnis",
+    "kat": "AI",
+    "harga": "Rp10.000.000",
+    "coret": "",
+    "desk": "Banyak alur, banyak tim. Beberapa nomor dan tim admin, Integrasi API dan sistem yang ada, Dashboard percakapan dan laporan.",
+    "img": "",
+    "emoji": "🤖",
+    "note": "mulai dari, ditambah Rp2.000.000 per bulan, final setelah konsultasi",
+    "aksi": "Konsultasi"
+  },
+  {
+    "nama": "Aplikasi AI: Mini App",
+    "kat": "Jasa",
+    "harga": "Rp5.000.000",
+    "coret": "",
+    "desk": "Satu fungsi yang langsung terasa manfaatnya. Form pesanan, booking, atau katalog online, Data masuk ke Google Sheets atau WhatsApp, Tampil rapi di HP dan komputer.",
+    "img": "",
+    "emoji": "🧩",
+    "note": "estimasi 5 sampai 10 hari kerja",
+    "aksi": "Konsultasi"
+  },
+  {
+    "nama": "Aplikasi AI: Web App",
+    "kat": "Jasa",
+    "harga": "Rp15.000.000",
+    "coret": "",
+    "desk": "Sistem kecil dengan login, data, dan fitur AI. Login pengguna dan hak akses, Database dan dashboard laporan, Fitur AI: jawab pertanyaan, ringkas data, buat konten.",
+    "img": "",
+    "emoji": "🧩",
+    "note": "mulai dari, estimasi 3 sampai 5 minggu",
+    "aksi": "Konsultasi"
+  },
+  {
+    "nama": "Sistem Kustom & IT Perusahaan",
+    "kat": "Jasa",
+    "harga": "Rp50.000.000",
+    "coret": "",
+    "desk": "Sesuai alur kerja perusahaan atau instansi. Analisis proses dan rancangan sistem, Integrasi API dan aplikasi mobile bila perlu, Keamanan, cadangan data, dan maintenance.",
+    "img": "",
+    "emoji": "🧩",
+    "note": "mulai dari, setelah analisis kebutuhan",
     "aksi": "Konsultasi"
   }
 ]
