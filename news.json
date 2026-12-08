@@ -1,5 +1,85 @@
 [
   {
+    "judul": "AI Bantu Astronom Temukan Potensi Planet Katai Baru",
+    "kategori": "AI",
+    "ringkasan": "Model AI Claude kini digunakan untuk menganalisis data arsip astronomi, berpotensi mengungkap kandidat planet katai yang sebelumnya terlewat.",
+    "tanggal": "2026-12-08",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdkFfelRfUTgxUmwxT2Rja1VHSHB4X3JUR2daQUNVNjF0dzhzOS0xbEFzQjdFOE9IRTc2Y0JseVNkenNnUFRZY3ItMzBYcm95S3VWSnMxOFFxVmgtRFA0Q1g0LU5idl91SnRGaHpydm1oTG1WRGpTeTQydWJacHAxNUI0ZnZsV3JaWmM1eXhhRnVHbk1DOWxj?oc=5",
+    "sumber": "Unite.AI"
+  },
+  {
+    "judul": "Pembentukan Aliansi Baru untuk Pengembangan Agen AI",
+    "kategori": "AI",
+    "ringkasan": "Sebuah inisiatif baru dibentuk untuk menyatukan para pemangku kepentingan dalam pengembangan agen kecerdasan buatan.",
+    "tanggal": "2026-12-08",
+    "baca": 2,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWVzJJUDZkOGJibUgwNTlhR3l0U3Jpa056cEhPRWFoV01wYTdjUkdpLUxOM0xwUklUdzhvX2NzZWpqVmVyZF9jVlhRY2NDaVo4RU1qbVZJNnNsd1AzN0tQME1DTnpNR0JOVnJicg?oc=5",
+    "sumber": "Vietnam.vn"
+  },
+  {
+    "judul": "Tiga Ponsel Terjangkau Rp1 Jutaan Tawarkan Fitur AI Canggih",
+    "kategori": "Gadget",
+    "ringkasan": "Tiga ponsel baru di kisaran harga Rp1 jutaan hadir dengan kemampuan edit foto berbasis AI dan asisten digital.",
+    "tanggal": "2026-12-08",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQX0xyNE5pbW5MQ09xSTFNZnhvbVBxQXdzUGI2Q2FpOFQ4QXBiQnNhaF9WU2xXcVc1VEVMQmluZlpseUdnWnJ2Si1ONEJDTUZycVZSdWpkTm54QXU5b280ZDRNdmd2WDIzUVdJRTBhaTdydWh5S00xcXJrcXJjNG9zaXRRWDBuTVpJdFc2Nk9PT1Izc3o3NWVGWjFReHlYNGUxU1ZvV2tOSGx6T0dvSFc0NWNOM1JwNFVpV0NUNS1pOFlaQUNQWlBTNjV1dUJqTk1zb3U0X0wtR2xuVHY5N3J3bFd0MDdnMDVLUHFrUi04TFVwQ1XSAfgBQVVfeXFMTjBKaXNhMHZPZ193T3l6ci1mM3dDSHhxdDhacVJaNDN5NEZzZFF2Qy00QkJLbjIxSTNnaHVxVFRWRkhrMnhLWWVlWnFFZXJwS2QzRWdPZVBETFpwbGNLYXQxQVg2eDRjWUhFa2J4dDJQblQ0YUwwWndtM3g4eFp1bnRrMktnNm9XaDl1cTB6V25jZVpMSDlORlhnSGtxLXlTZjhOUWY0cmFiNWhuVnNyRkNTOTctZjBxZE1rVUVNLWZzVmNrQXNzZ09lTzlpbGhSOGkzUFdyOHRnZzRWSUY4b0FtYXNkNnpqX3pUd3Bkd1R0TjNwZnVnS1Y?oc=5",
+    "sumber": "VIVA.co.id"
+  },
+  {
+    "judul": "Satelit SpaceXAI Ukur Emisi Pembangkit Listrik Berbasis Gas",
+    "kategori": "AI",
+    "ringkasan": "Studi terbaru menggunakan satelit untuk mengukur emisi gas dari pembangkit listrik, memberikan data penting bagi pemantauan lingkungan.",
+    "tanggal": "2026-12-08",
+    "baca": 4,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSXZPUjRYbVlDNWprOURUdl9SdktPbnVzQjREc1Y5QlVNTnNob2Z6eDA2bmhtbXlVRnp0Yy1QZ3ZxQkNiTHlqekxkTGxqVVNRVmNaNk55cjJTS1MtMXc0NG5EaHNKSFFwUzFic2M5UTk4TFh4bVFxZWtkRzU5REF6bFBXal9hYVNVRDFFQkZBM01qZnpJR2dJY3BiWW5odw?oc=5",
+    "sumber": "Unite.AI"
+  },
+  {
+    "judul": "Peternakan Sapi Perah Otomatis Sepenuhnya Berkat AI di Brasil",
+    "kategori": "AI",
+    "ringkasan": "Sebuah peternakan sapi perah di Brasil berhasil mencapai otomatisasi penuh berkat penerapan teknologi kecerdasan buatan.",
+    "tanggal": "2026-12-08",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd09JMzR5T3E2NWQzOENuQVFxWmowMFEyVW1iS2pscVdaWVRKaGhjcWtGQ2tLcDNnNjl6TnRhOC14R1lELVc5NzE2NjNGcWJMLWdkWUhMTkdDNms4MUQwOU91dHVWbW5pdGlEb3pKeldSa2RaMldYUDh1WkZiUG03cTVONkZlZEpBbVJ5MEZucC12S0E?oc=5",
+    "sumber": "Vietnam.vn"
+  },
+  {
+    "judul": "Samsung Revisi Target Produksi Ponsel Menjadi 230 Juta Unit",
+    "kategori": "Gadget",
+    "ringkasan": "Samsung menyesuaikan target produksi ponselnya untuk tahun 2027, kini menetapkan angka 230 juta unit.",
+    "tanggal": "2026-12-08",
+    "baca": 2,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMWxsd2dSTDlGbm1wdnJJbVlBOWNYMUlpNFZ1MzZJUzh4aXptYzJTcG9KTVFqZXV1ZnNFWVdUdVVpVUlWVTdhZHRiVGpzaUtydkdsNkF2QkhRVkIwTXZGTnF6X1VrX2dFalh6TlAyM01LLVk4dU1OeTFGTnVuQ2ZLY1FLLVJoaEV6azIybUtieU5PQ2QtM21j?oc=5",
+    "sumber": "gadget.qoo10.co.id"
+  },
+  {
+    "judul": "BSSN Deteksi Miliaran Anomali Internet, Soroti Keamanan Fintech dan ISP",
+    "kategori": "Keamanan",
+    "ringkasan": "BSSN mendeteksi 5,5 miliar anomali lalu lintas internet, menyoroti pentingnya keamanan siber bagi layanan fintech dan ISP.",
+    "tanggal": "2026-12-08",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc1lINjNQRk1NaWVKUDduampCZFVWWVIxTF9pemV6Nm5wRkhCV2IxaTlnSUhjd0VjbjVCOFp3WjZKU2VTeEhSYVBUbkZHNjllYzdBbi10RHl0WThRTjlDVW0wOWRrUmp1Y3hJTHlLMVZYbHBCcHpPVkNlRzRCLXQ3R21HODBBUDRLSmNNVE9TUDN5T3Vja3lmWUxhaUpMZ1NGbmV5U0xieTlYbl9qRGlRRHA5aGN4ZDNn?oc=5",
+    "sumber": "VOI.ID"
+  },
+  {
+    "judul": "AI Diterapkan untuk Perjuangan Melawan Kanker dan Pahami Kehidupan",
+    "kategori": "AI",
+    "ringkasan": "Kecerdasan buatan kini berperan penting dalam penelitian medis untuk memahami kehidupan dan mengembangkan pengobatan kanker.",
+    "tanggal": "2026-12-08",
+    "baca": 4,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVRxX2lxb2NrdTZTSXhCa0pxRnRHTXpoVUY2TGE0WkhOM1ZCbTdUaHFSNEgycU0tSVpGX3RmRkRXS2tScDBuVzIxMU9Yc2d6Y0gzcnVWc0FGQzFSZm1JZ2FhcTM1VzlaMEJPOXdCZ0U3dXJhUjRvUS0yLVExY3dTZlFVUnZHbjRE?oc=5",
+    "sumber": "Vietnam.vn"
+  },
+  {
     "judul": "Gagasan Ubah Data Jadi Kecerdasan untuk Indonesia Digital",
     "kategori": "AI",
     "ringkasan": "Najib Fitrianto memaparkan ide strategis untuk memanfaatkan data guna mendorong kemajuan Indonesia di era digital.",
@@ -158,85 +238,5 @@
     "img": "",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTEw1dEFkYXU0WDUzTFc2d1pvblh5UFNOOURrUVZmMGdwV3VRLWhQTllVdlQ3bTJtc18yVVZ0YWg4QWx6YkxicHk5RHZkNTE3TWV0TUV2Q2dsaG1iQnVYZ3JmYWRBSlZSdDRaRFo3bVp1WjVORlNweFFVVENzdzJiTkw4ODlhTmhEbWtfaWtKYzdmNTJfWTh2MkFPR3N4SnpEWEh4b0FESTE5LVF3SDJTcVZaX3hTZ2xXZWZNVW1ZWm5fdw?oc=5",
     "sumber": "Berita Cilegon"
-  },
-  {
-    "judul": "Pria Ini Tinggalkan Karir Demi Buat Konten Sejarah Menggunakan AI",
-    "kategori": "AI",
-    "ringkasan": "Seorang individu memilih beralih profesi untuk fokus menciptakan video sejarah yang dihasilkan oleh kecerdasan buatan.",
-    "tanggal": "2026-12-06",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hYjBlRDM2UUhxZ0NtZHRuNzY1cDZldGpvdkd5Y09rblZFeGVnc2Vaa3JqMzExUWY4anlpX2pUNHRvczgxdlhXZkxLMFM1TzZEMFhzTlI1VWJwX3BzRkN1UzNuUEUtcXJq?oc=5",
-    "sumber": "infotoday.id"
-  },
-  {
-    "judul": "BRIN Kembangkan Teknologi Pantau Jantung untuk Inovasi Kesehatan",
-    "kategori": "AI",
-    "ringkasan": "Badan Riset dan Inovasi Nasional mengembangkan teknologi pemantau fungsi jantung guna memperkuat inovasi di sektor kesehatan.",
-    "tanggal": "2026-12-06",
-    "baca": 4,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbTZJOFZjRm5jMzg2a0xRMWJBamh3QjM5T080OWRETGVOWjRKaDN3Z3JCUWRhbVhiRDZnNF9vRGEzNkhJbzFrbTIyT0diLUR2TnlDOG5zTHdkeDktVkpHWXU2RkJaUVI2ZWdSajNoR0RkY25fLXNKTVNLRGkxQ3RvcTY1dUtVQ0ZrSl9HRDZjZFhWRFBVMVM2ZWpZaHNGSnlFM29Kbi1DaUEwRXBEdmdiWmY2ZjE4ZC0yM2FFQg?oc=5",
-    "sumber": "Badan Riset dan Inovasi Nasional"
-  },
-  {
-    "judul": "Elektrifikasi Peralatan Bandara Dukung Penerbangan Ramah Lingkungan",
-    "kategori": "Startup",
-    "ringkasan": "Penggunaan peralatan bandara yang beralih ke listrik menjadi langkah penting untuk mewujudkan penerbangan dengan emisi karbon rendah.",
-    "tanggal": "2026-12-06",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSTRLd0RvbzRqUHBJSFFXR192Uk1KMHdqMUkzdm9CWEY4SFltX3AxTzVfTTE3cmxnaHFpSGlETGpSMENnRV81ZURsdHk1ZDVoUW1BSmtxY2pfQklDTGt2R3FJQWduOXZLMFpIU0duYzJuSjNxN1ZYNHdPbmdIeEtuZEZBWUNXZGI4QnNTZzhHTlhBM3R1OUFJeHJra0hTSWF5NE1hdEg5TmhPOEt0UTUzOVg3bS1vZl9PbW5RUkdUcmM?oc=5",
-    "sumber": "Badan Riset dan Inovasi Nasional"
-  },
-  {
-    "judul": "China Terapkan Pembatasan Ekspor Robot dan Komponen Mulai Akhir Desember",
-    "kategori": "Startup",
-    "ringkasan": "Pemerintah China akan memberlakukan larangan ekspor untuk robot serta komponen terkaitnya mulai tanggal 29 Desember mendatang.",
-    "tanggal": "2026-12-06",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWW9zOUJzRWZGSS16V3Q0dzVnZTJZTktFY2MxYWh4UkJwNXc1bWFKcXFaN21STGtmQ0NGT0M0VXdKOVhHQ29yRUxsdmRvb3JiSmEzQmxCcHF1d2YzSTlTM29zZjBXb1FRalZPRjhzM3pqamJMN2NHWGpWRndCTk1FcWR3?oc=5",
-    "sumber": "cwibc.co.id"
-  },
-  {
-    "judul": "Kolaborasi Komdigi dan Ericsson Perluas Akses 5G untuk Bisnis dan Anak Muda",
-    "kategori": "Internet",
-    "ringkasan": "Kerja sama ini bertujuan mempercepat pertumbuhan ekonomi digital dengan membuka akses teknologi 5G bagi kalangan bisnis dan generasi muda.",
-    "tanggal": "2026-12-06",
-    "baca": 4,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcmtFY0hramFuR2F0SmhOVlpYc3ctM1BJaXAyaFBLNm9UVEFCOFNfdjFUSEI3UVptTzVVLURuSXV3dUpZRm9PMHJTMVk3bUVfVUhKY2JBbXYwQmtQdWpXVHRWYXBvVzlqcFh0cDFOYjVKcEZqbGIwZU5Zc0NlcmV0OGVFazgwUEJiUEQyMjlNcXdDNmN4VHFlNVRFdmNmSkN0dDlQbTFJOHhpWnhZR003N05ydlV4MUYwVUNQWWkyNWg0Zw?oc=5",
-    "sumber": "MetroTVNews.com"
-  },
-  {
-    "judul": "Meta Batasi Konten AI Tak Berlabel di Instagram",
-    "kategori": "AI",
-    "ringkasan": "Meta akan membatasi jangkauan konten buatan kecerdasan buatan yang tidak diberi label di platform Instagram.",
-    "tanggal": "2026-12-06",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iS2FHZ0hBSDhmTUlWM3lFZ3pUSnBHQS1pcmdHWE5YdnNwVFVIRzdSUUhrTFFKSThSRkQzaFA5NVlZaUJha2htWDhtSDRvSnFqdTRZMlBXdThjdVozd2FtSw?oc=5",
-    "sumber": "cwibc.co.id"
-  },
-  {
-    "judul": "Rusia Tingkatkan Kekuatan Rudal Kinzhal dan Zircon Lewat Teknologi Baru",
-    "kategori": "AI",
-    "ringkasan": "Rusia dilaporkan berhasil meningkatkan kemampuan rudal jarak jauhnya, Kinzhal dan Zircon, berkat kemajuan teknologi terbaru.",
-    "tanggal": "2026-12-06",
-    "baca": 4,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3J0UExRdUhwQ25TZGs5Zm1oSmJ4cnhUWUxzVHU5TlpSZmd6M0dmR0kxaXhQSG01aDYwMVJMX2lNdjlDSXJwQ2JIOTJxWVZxSThBSFNhMVVyRVhpaXYtejJCTVhTT19VdXRieXZLbEdGampMN1ZnS0NMWnhNMmZDa0h2SVJQZ2MxY2xBSWltbVlpS3Q1MEd4RDZYODFadmZpRGc?oc=5",
-    "sumber": "Vietnam.vn"
-  },
-  {
-    "judul": "Praktisi AI Hadir di UIN Ar-Raniry untuk Studium Generale",
-    "kategori": "AI",
-    "ringkasan": "Fakultas Dakwah dan Komunikasi UIN Ar-Raniry mengundang pakar kecerdasan buatan untuk memberikan wawasan dalam acara Studium Generale.",
-    "tanggal": "2026-12-06",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTmZDclR0bC1QdmlRVXhyYWxMbnFUUHlwTzlnbDNEU0NFM0EwaVlNeVZicmhRY2hRSUZqd2UyX2VuTjlsT3JHemVYeXRzbUJyZjN6T3dNWTNGWEVFVFF3dG5Tay05WFdFSUN4UHRvQkRzaTF5bjhKeFlaa3lRR21ic0sxdmFiVzZua29OUDhMd1dYUnVyNlhEMWFkWUp3VG1sa3JlV3MtWHRIbU9wcG8wQzZhMUE0VU5hWWJwajc5SEcwX1ZOdEE?oc=5",
-    "sumber": "Warta Ar-Raniry"
   }
 ]
