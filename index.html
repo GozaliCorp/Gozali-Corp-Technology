@@ -604,6 +604,7 @@ footer .pay b{color:#fff;font-weight:600}
       <a href="#services">Layanan</a>
       <a href="#paket">Paket &amp; Harga</a>
       <a href="#shop">Produk Digital</a>
+      <a href="https://lynk.id/gozalicorp" target="_blank" rel="noopener">Toko Lynk</a>
       <a href="otomasi.html">Otomasi</a>
       <a href="#faq">Tanya Jawab</a>
     </nav>
@@ -1010,6 +1011,7 @@ footer .pay b{color:#fff;font-weight:600}
           <li><a href="#services">Layanan</a></li>
           <li><a href="#trust">Mengapa Kami</a></li>
           <li><a href="#shop">Produk Digital</a></li>
+          <li><a href="https://lynk.id/gozalicorp" target="_blank" rel="noopener">Toko Lynk</a></li>
           <li><a href="otomasi.html">Paket Otomasi</a></li>
           <li><a href="#paket">Paket &amp; Harga</a></li>
           <li><a href="#edukasi">Edukasi</a></li>
@@ -1026,6 +1028,7 @@ footer .pay b{color:#fff;font-weight:600}
           <li><a href="https://wa.me/6281399899954" target="_blank" rel="noopener">WhatsApp CS: 0813-9989-9954</a></li>
           <li><a href="mailto:gozalitechnology@gmail.com">gozalitechnology@gmail.com</a></li>
           <li><a href="#shop">Etalase Produk</a></li>
+          <li><a href="https://lynk.id/gozalicorp" target="_blank" rel="noopener">Toko Lynk: lynk.id/gozalicorp</a></li>
         </ul>
       </div>
 
@@ -1594,7 +1597,7 @@ loadEdukasi().then(renderEdukasi);
   // menu aktif sesuai bagian yang sedang dilihat
   const links=[...document.querySelectorAll('#navLinks a')];
   const secIO=new IntersectionObserver(es=>{es.forEach(e=>{ if(e.isIntersecting){ links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id)); } });},{rootMargin:'-45% 0px -50% 0px'});
-  links.forEach(a=>{ const t=document.querySelector(a.getAttribute('href')); if(t) secIO.observe(t); });
+  links.forEach(a=>{ const h=a.getAttribute('href'); if(h.charAt(0)!=='#') return; const t=document.querySelector(h); if(t) secIO.observe(t); });
   // panjang lintasan titik emas di panel alur
   const fs=document.getElementById('flowSteps');
   const setH=()=>{ if(!fs) return; const it=fs.querySelectorAll('.fs'); if(it.length<2) return;
