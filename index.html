@@ -1348,7 +1348,7 @@ function renderProducts(list){
     const cover = img ? `<img src="${esc(img)}" alt="${esc(title)}" loading="lazy">`
       : isBook ? `<div class="book"><b>${esc(title)}</b><small>GOZALI CORP</small></div>`
       : `<span class="emoji">${emoji}</span>`;
-    const coverCls = img ? (/lynkid\.my\.id|lynk\.b-cdn\.net/i.test(img) ? 'fit' : '') : (isBook ? 'k-ebook' : /^(ai|otomasi)$/i.test(kind) ? 'k-ai' : 'k-jasa');
+    const coverCls = img ? (/lynkid\.my\.id|lynk\.b-cdn\.net/i.test(img) ? 'fit' : '') : (isBook ? 'k-ebook' : /^(ai|ai tools|otomasi)$/i.test(kind) ? 'k-ai' : 'k-jasa');
     const viaLynk = isLynk(checkout);
     const hemat = hitungHemat(p.harga||p.price, p.coret);
     const card=document.createElement('div');
@@ -1389,8 +1389,8 @@ function renderProducts(list){
   SHOP_STATE.k='all'; applyShopFilter();
 }
 /* ---- Filter kategori produk ---- */
-const KAT_ORDER=['ebook','template','mrr','plr','kursus','database','bundle','digital','tools','otomasi','ai','jasa'];
-const KAT_LABEL={ebook:'E-Book',template:'Template',mrr:'MRR',plr:'PLR',kursus:'Kursus',database:'Database',bundle:'Bundle',digital:'Digital',tools:'Tools & Software',otomasi:'Otomasi',ai:'AI',jasa:'Jasa'};
+const KAT_ORDER=['ebook','template','mrr','plr','kursus','database','bundle','digital','tools','aitools','otomasi','ai','jasa'];
+const KAT_LABEL={ebook:'E-Book',template:'Template',mrr:'MRR',plr:'PLR',kursus:'Kursus',database:'Database',bundle:'Bundle',digital:'Digital',tools:'Tools & Software',aitools:'AI Tools',otomasi:'Otomasi',ai:'AI',jasa:'Jasa'};
 function katKey(k){ const t=String(k||'Produk').trim().toLowerCase().replace(/[^a-z0-9]+/g,''); return t==='ebooks'?'ebook':(t||'produk'); }
 function katRank(k){ const i=KAT_ORDER.indexOf(katKey(k)); return i<0?KAT_ORDER.length:i; }
 function buildShopFilter(list){
