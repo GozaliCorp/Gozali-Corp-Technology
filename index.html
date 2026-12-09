@@ -1348,7 +1348,7 @@ function renderProducts(list){
     const cover = img ? `<img src="${esc(img)}" alt="${esc(title)}" loading="lazy">`
       : isBook ? `<div class="book"><b>${esc(title)}</b><small>GOZALI CORP</small></div>`
       : `<span class="emoji">${emoji}</span>`;
-    const coverCls = img ? (/lynkid\.my\.id|lynk\.b-cdn\.net/i.test(img) ? 'fit' : '') : (isBook ? 'k-ebook' : /^(ai|ai tools|otomasi)$/i.test(kind) ? 'k-ai' : 'k-jasa');
+    const coverCls = img ? (/lynkid\.my\.id|lynk\.b-cdn\.net|^img\/ai-tools\//i.test(img) ? 'fit' : '') : (isBook ? 'k-ebook' : /^(ai|ai tools|otomasi)$/i.test(kind) ? 'k-ai' : 'k-jasa');
     const viaLynk = isLynk(checkout);
     const hemat = hitungHemat(p.harga||p.price, p.coret);
     const card=document.createElement('div');
