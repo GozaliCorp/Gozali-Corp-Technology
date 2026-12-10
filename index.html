@@ -255,6 +255,8 @@ a.marquee-item:hover::after{background:#fff}
 .prod-cover.fit{background:#fff}
 .price.lynk-price{font-size:14px}
 .prod-cover.fit img{object-fit:contain;padding:10px}
+.prod-cover.sq{aspect-ratio:1/1;background:#0E1A40}
+.prod-cover.sq img{object-fit:contain;padding:0}
 .prod.is-more{display:none}
 .shop-grid.filtered .prod.is-more{display:flex}
 .shop-grid .prod.is-off{display:none!important}
@@ -1348,7 +1350,7 @@ function renderProducts(list){
     const cover = img ? `<img src="${esc(img)}" alt="${esc(title)}" loading="lazy">`
       : isBook ? `<div class="book"><b>${esc(title)}</b><small>GOZALI CORP</small></div>`
       : `<span class="emoji">${emoji}</span>`;
-    const coverCls = img ? (/lynkid\.my\.id|lynk\.b-cdn\.net|ai-tools\//i.test(img) ? 'fit' : '') : (isBook ? 'k-ebook' : /^(ai|ai tools|otomasi)$/i.test(kind) ? 'k-ai' : 'k-jasa');
+    const coverCls = img ? (/lynkid\.my\.id|lynk\.b-cdn\.net/i.test(img) ? 'fit' : (/ai-tools\//i.test(img) ? 'sq' : '')) : (isBook ? 'k-ebook' : /^(ai|ai tools|otomasi)$/i.test(kind) ? 'k-ai' : 'k-jasa');
     const viaLynk = isLynk(checkout);
     const hemat = hitungHemat(p.harga||p.price, p.coret);
     const card=document.createElement('div');
