@@ -1391,8 +1391,8 @@ function renderProducts(list){
   SHOP_STATE.k='all'; applyShopFilter();
 }
 /* ---- Filter kategori produk ---- */
-const KAT_ORDER=['ebook','template','mrr','plr','kursus','database','bundle','digital','tools','aitools','otomasi','ai','jasa'];
-const KAT_LABEL={ebook:'E-Book',template:'Template',mrr:'MRR',plr:'PLR',kursus:'Kursus',database:'Database',bundle:'Bundle',digital:'Digital',tools:'Tools & Software',aitools:'AI Tools',otomasi:'Otomasi',ai:'AI',jasa:'Jasa'};
+const KAT_ORDER=['ebook','template','mrr','plr','database','bundle','digital','tools','aitools','otomasi','ai','jasa'];
+const KAT_LABEL={ebook:'E-Book',template:'Template',mrr:'MRR',plr:'PLR',database:'Database',bundle:'Bundle',digital:'Digital',tools:'Tools & Software',aitools:'AI Tools',otomasi:'Otomasi',ai:'AI',jasa:'Jasa'};
 function katKey(k){ const t=String(k||'Produk').trim().toLowerCase().replace(/[^a-z0-9]+/g,''); return t==='ebooks'?'ebook':(t||'produk'); }
 function katRank(k){ const i=KAT_ORDER.indexOf(katKey(k)); return i<0?KAT_ORDER.length:i; }
 function buildShopFilter(list){
