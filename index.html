@@ -719,8 +719,15 @@ body{font-size:16.5px}
 @media(hover:none){.prod-cover.zoomable::after{opacity:1}}
 .imglb{position:fixed;inset:0;z-index:99999;background:rgba(5,10,25,.92);display:none;flex-direction:column;align-items:center;justify-content:center;padding:16px;cursor:zoom-out}
 .imglb.on{display:flex}
-.imglb img{max-width:min(96vw,1200px);max-height:84vh;width:auto;height:auto;object-fit:contain;border-radius:12px;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.5);cursor:default}
-.imglb-cap{color:#fff;margin:12px 0 0;font-size:.95rem;text-align:center;max-width:90vw}
+.imglb-stage{max-width:96vw;max-height:78vh;overflow:auto;display:flex;border-radius:12px;touch-action:pan-x pan-y pinch-zoom;cursor:default}
+.imglb-stage.zoomed{cursor:grab}
+.imglb img{display:block;margin:auto;max-width:min(96vw,1200px);max-height:78vh;width:auto;height:auto;flex:none;object-fit:contain;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.5);cursor:zoom-in}
+.imglb-stage.zoomed img{cursor:zoom-out}
+.imglb-bar{display:flex;align-items:center;gap:8px;margin-top:12px;background:rgba(255,255,255,.12);padding:6px 10px;border-radius:999px}
+.imglb-bar button{min-width:44px;height:44px;border-radius:999px;border:0;background:#fff;color:#0b1b3a;font-size:24px;font-weight:700;cursor:pointer;padding:0 12px}
+.imglb-bar .imglb-reset{font-size:.85rem}
+.imglb-pct{color:#fff;font-weight:600;min-width:52px;text-align:center}
+.imglb-cap{color:#fff;margin:8px 0 0;font-size:.95rem;text-align:center;max-width:90vw}
 .imglb-x{position:absolute;top:12px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#0b1b3a;font-size:28px;line-height:1;cursor:pointer}
 </style>
 </head>
@@ -1470,17 +1477,44 @@ async function loadProducts(){
   try{ const r=await fetch('products.json',{cache:'no-store'}); if(r.ok){ const d=await r.json(); const a=Array.isArray(d)?d:(d.products||[]); if(a.length) return a; } }catch(e){}
   return DEFAULT_PRODUCTS;
 }
+var lbZ=1, lbBase=0;
+function lbApply(){
+  const lb=document.getElementById('imgLb'); if(!lb) return;
+  const im=lb.querySelector('img'), st=lb.querySelector('.imglb-stage');
+  if(!lbBase){ lbBase=im.getBoundingClientRect().width; if(lbBase<200) lbBase=Math.min(window.innerWidth*0.9,600); }
+  if(lbZ<=1){ im.style.width=''; im.style.maxWidth=''; im.style.maxHeight=''; st.classList.remove('zoomed'); }
+  else { im.style.maxWidth='none'; im.style.maxHeight='none'; im.style.width=(lbBase*lbZ)+'px'; st.classList.add('zoomed'); }
+  lb.querySelector('.imglb-pct').textContent=Math.round(lbZ*100)+'%';
+}
+function lbZoom(d,fromX,fromY){
+  const lb=document.getElementById('imgLb'); if(!lb) return;
+  const st=lb.querySelector('.imglb-stage'), old=lbZ;
+  lbZ=Math.min(4,Math.max(1,Math.round((d===0?1:lbZ+d)*100)/100));
+  if(lbZ===old) return;
+  const r=st.getBoundingClientRect(), x=(fromX==null?r.width/2:fromX-r.left), y=(fromY==null?r.height/2:fromY-r.top);
+  const px=(st.scrollLeft+x)/old, py=(st.scrollTop+y)/old;
+  lbApply(); st.scrollLeft=px*lbZ-x; st.scrollTop=py*lbZ-y;
+}
 function openLightbox(src,alt){
   let lb=document.getElementById('imgLb');
   if(!lb){ lb=document.createElement('div'); lb.id='imgLb'; lb.className='imglb'; lb.setAttribute('role','dialog'); lb.setAttribute('aria-modal','true');
-    lb.innerHTML='<button type="button" class="imglb-x" aria-label="Tutup">&times;</button><img alt=""><p class="imglb-cap"></p>';
-    lb.addEventListener('click',e=>{ if(e.target.tagName!=='IMG') closeLightbox(); });
+    lb.innerHTML='<button type="button" class="imglb-x" aria-label="Tutup">&times;</button><div class="imglb-stage"><img alt=""></div><div class="imglb-bar"><button type="button" data-z="-" aria-label="Perkecil">&minus;</button><span class="imglb-pct">100%</span><button type="button" data-z="+" aria-label="Perbesar">+</button><button type="button" data-z="0" class="imglb-reset">Reset</button></div><p class="imglb-cap"></p>';
+    lb.addEventListener('click',e=>{
+      const z=e.target.closest('[data-z]');
+      if(z){ e.stopPropagation(); const k=z.dataset.z; lbZoom(k==='+'?0.5:k==='-'?-0.5:0); return; }
+      if(e.target.tagName==='IMG'){ lbZoom(lbZ>1?0:1.5,e.clientX,e.clientY); if(lbZ===1) lbApply(); return; }
+      if(e.target.closest('.imglb-x')||e.target===lb||e.target.classList.contains('imglb-stage')) closeLightbox();
+    });
+    lb.querySelector('.imglb-stage').addEventListener('wheel',e=>{ e.preventDefault(); lbZoom(e.deltaY<0?0.25:-0.25,e.clientX,e.clientY); },{passive:false});
     document.body.appendChild(lb); }
-  lb.querySelector('img').src=src; lb.querySelector('img').alt=alt||''; lb.querySelector('.imglb-cap').textContent=alt||'';
+  const im=lb.querySelector('img'); lbZ=1; lbBase=0; im.style.width=''; im.style.maxWidth=''; im.style.maxHeight='';
+  im.onload=()=>{ lbBase=0; lbApply(); };
+  im.src=src; im.alt=alt||''; lb.querySelector('.imglb-cap').textContent=alt||'';
+  lb.querySelector('.imglb-stage').classList.remove('zoomed'); lb.querySelector('.imglb-stage').scrollTo(0,0); lb.querySelector('.imglb-pct').textContent='100%';
   lb.classList.add('on'); document.body.style.overflow='hidden'; lb.querySelector('.imglb-x').focus();
 }
 function closeLightbox(){ const lb=document.getElementById('imgLb'); if(lb){ lb.classList.remove('on'); document.body.style.overflow=''; } }
-document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeLightbox(); });
+document.addEventListener('keydown',e=>{ const on=document.getElementById('imgLb')&&document.getElementById('imgLb').classList.contains('on'); if(!on) return; if(e.key==='Escape') closeLightbox(); else if(e.key==='+'||e.key==='=') lbZoom(0.5); else if(e.key==='-') lbZoom(-0.5); else if(e.key==='0') lbZoom(0); });
 function renderProducts(list){
   const grid=document.getElementById('shopGrid'); if(!grid) return;
   if(!list || !list.length){ grid.innerHTML='<div class="shop-empty">Belum ada produk. Tambahkan lewat panel admin.</div>'; return; }
