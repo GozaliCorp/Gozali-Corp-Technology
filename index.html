@@ -712,6 +712,17 @@ body{font-size:16.5px}
 }
 
 </style>
+<style>
+.prod-cover.zoomable{cursor:zoom-in;position:relative}
+.prod-cover.zoomable::after{content:"🔍 Perbesar";position:absolute;right:8px;bottom:8px;background:rgba(10,20,40,.78);color:#fff;font-size:.72rem;font-weight:600;padding:4px 9px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none}
+.prod-cover.zoomable:hover::after,.prod-cover.zoomable:focus-visible::after{opacity:1}
+@media(hover:none){.prod-cover.zoomable::after{opacity:1}}
+.imglb{position:fixed;inset:0;z-index:99999;background:rgba(5,10,25,.92);display:none;flex-direction:column;align-items:center;justify-content:center;padding:16px;cursor:zoom-out}
+.imglb.on{display:flex}
+.imglb img{max-width:min(96vw,1200px);max-height:84vh;width:auto;height:auto;object-fit:contain;border-radius:12px;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.5);cursor:default}
+.imglb-cap{color:#fff;margin:12px 0 0;font-size:.95rem;text-align:center;max-width:90vw}
+.imglb-x{position:absolute;top:12px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#0b1b3a;font-size:28px;line-height:1;cursor:pointer}
+</style>
 </head>
 <body>
 <div id="scrollbar"></div>
@@ -1459,6 +1470,17 @@ async function loadProducts(){
   try{ const r=await fetch('products.json',{cache:'no-store'}); if(r.ok){ const d=await r.json(); const a=Array.isArray(d)?d:(d.products||[]); if(a.length) return a; } }catch(e){}
   return DEFAULT_PRODUCTS;
 }
+function openLightbox(src,alt){
+  let lb=document.getElementById('imgLb');
+  if(!lb){ lb=document.createElement('div'); lb.id='imgLb'; lb.className='imglb'; lb.setAttribute('role','dialog'); lb.setAttribute('aria-modal','true');
+    lb.innerHTML='<button type="button" class="imglb-x" aria-label="Tutup">&times;</button><img alt=""><p class="imglb-cap"></p>';
+    lb.addEventListener('click',e=>{ if(e.target.tagName!=='IMG') closeLightbox(); });
+    document.body.appendChild(lb); }
+  lb.querySelector('img').src=src; lb.querySelector('img').alt=alt||''; lb.querySelector('.imglb-cap').textContent=alt||'';
+  lb.classList.add('on'); document.body.style.overflow='hidden'; lb.querySelector('.imglb-x').focus();
+}
+function closeLightbox(){ const lb=document.getElementById('imgLb'); if(lb){ lb.classList.remove('on'); document.body.style.overflow=''; } }
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeLightbox(); });
 function renderProducts(list){
   const grid=document.getElementById('shopGrid'); if(!grid) return;
   if(!list || !list.length){ grid.innerHTML='<div class="shop-empty">Belum ada produk. Tambahkan lewat panel admin.</div>'; return; }
@@ -1500,6 +1522,8 @@ function renderProducts(list){
           <button class="buy"${checkout&&!isInternal(checkout)?' title="Bayar otomatis, file langsung dikirim ke email"':''}>${esc(aksi==='Beli'?'Beli Sekarang':aksi)}</button>`}
         </div>
       </div>`;
+    if(img){ const cv=card.querySelector('.prod-cover'); cv.classList.add('zoomable'); cv.setAttribute('role','button'); cv.setAttribute('tabindex','0'); cv.setAttribute('aria-label','Perbesar gambar '+title);
+      const open=()=>openLightbox(img,title); cv.addEventListener('click',open); cv.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); open(); } }); }
     card.querySelector('.buy').addEventListener('click',()=>{
       // Ada link checkout otomatis → buka halaman pembayaran; kalau tidak, pakai formulir WhatsApp lama
       if(checkout && isInternal(checkout)){ location.href=checkout.replace(/^https:\/\/(www\.)?gozalicorp\.my\.id\//i,'/'); return; }
