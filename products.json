@@ -481,114 +481,6 @@
   },
   {
     "kat": "Ebook",
-    "nama": "Cuan dari AI",
-    "desk": "15 Cara Menghasilkan Uang — peluang jasa & produk berbasis AI",
-    "harga": "49000",
-    "coret": "99000",
-    "note": "",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "Folder%20img/ai-tools/cuan-dari-ai.jpg",
-    "checkout_url": ""
-  },
-  {
-    "kat": "Ebook",
-    "nama": "Jualan Laris dengan AI",
-    "desk": "Pakai AI untuk copywriting produk, balas chat, dan closing",
-    "harga": "49000",
-    "coret": "99000",
-    "note": "",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "Folder%20img/ai-tools/jualan-laris-dengan-ai.jpg",
-    "checkout_url": ""
-  },
-  {
-    "kat": "Ebook",
-    "nama": "AI untuk UMKM",
-    "desk": "Dari Warung ke Digital — panduan sederhana khusus pemilik usaha kecil.",
-    "harga": "49000",
-    "coret": "99000",
-    "note": "",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "Folder%20img/ai-tools/ai-untuk-umkm.jpg",
-    "checkout_url": ""
-  },
-  {
-    "kat": "Ebook",
-    "nama": "1000+ Prompt ChatGPT",
-    "desk": "Lebih dari 1000 perintah ChatGPT siap pakai.",
-    "harga": "99000",
-    "coret": "",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://w-lynk.b-cdn.net/lynk.id/products/22-05-2023/1684688666956_3688283",
-    "checkout_url": "https://lynk.id/gozalicorp/7dAKpye"
-  },
-  {
-    "kat": "Ebook",
-    "nama": "ChatGPT Formula – Panduan Produktif Pakai ChatGPT",
-    "desk": "Panduan memakai ChatGPT supaya kerja lebih produktif.",
-    "harga": "39000",
-    "coret": "",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/05-09-2024/1725523129093_6963365",
-    "checkout_url": "https://lynk.id/gozalicorp/BoEZW95"
-  },
-  {
-    "kat": "Ebook",
-    "nama": "17 Mantra Ajaib ChatGPT",
-    "desk": "17 formula prompt ChatGPT untuk produktivitas.",
-    "harga": "49312",
-    "coret": "",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/11-07-2025/1752226308989_5093163.webp",
-    "checkout_url": "https://lynk.id/gozalicorp/gp60Knz"
-  },
-  {
-    "kat": "Ebook",
-    "nama": "ChatGPT Mastery – Produktivitas Mahasiswa",
-    "desk": "Formula ChatGPT untuk tugas dan produktivitas mahasiswa.",
-    "harga": "29317",
-    "coret": "",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/01-08-2024/1722525814649_2634234",
-    "checkout_url": "https://lynk.id/gozalicorp/e7plQNK"
-  },
-  {
-    "kat": "Ebook",
-    "nama": "Essay Mastery – Bikin Essay dengan ChatGPT",
-    "desk": "Formula menyusun essay dengan bantuan ChatGPT.",
-    "harga": "89313",
-    "coret": "120000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/17-03-2025/1742198584932_5357302",
-    "checkout_url": "https://lynk.id/gozalicorp/qp424P2"
-  },
-  {
-    "kat": "Ebook",
-    "nama": "Ebook ChatGPT Secret + Grup Eksklusif",
-    "desk": "Rahasia memaksimalkan ChatGPT, plus akses grup eksklusif.",
-    "harga": "125000",
-    "coret": "750000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/30-10-2024/1730270289731_3199673",
-    "checkout_url": "https://lynk.id/gozalicorp/RjNPwjy"
-  },
-  {
-    "kat": "Ebook",
     "nama": "AI Image Prompt Secrets + Bonus Eksklusif",
     "desk": "Kuasai prompt untuk membuat gambar AI berkualitas.",
     "harga": "299000",
@@ -598,18 +490,6 @@
     "emoji": "",
     "img": "https://cdn.lynkid.my.id/products/16-02-2025/1739724747523_6838879",
     "checkout_url": "https://lynk.id/gozalicorp/wxm0LLd"
-  },
-  {
-    "kat": "MRR",
-    "nama": "Kelas Cuan dari Produk Digital (4 Produk + Hak Jual)",
-    "desk": "4 produk digital sekaligus dengan hak menjual kembali.",
-    "harga": "99000",
-    "coret": "495000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/15-05-2024/1715792302549_1241484.svg",
-    "checkout_url": "https://lynk.id/gozalicorp/G1jRwNx"
   },
   {
     "kat": "MRR",
@@ -648,30 +528,6 @@
     "checkout_url": "https://lynk.id/gozalicorp/nWVEJvA"
   },
   {
-    "kat": "Bundle",
-    "nama": "Bundling Bisnis Produk Digital + Bimbingan Private",
-    "desk": "Paket produk digital untuk pemula, dengan bimbingan private via WhatsApp.",
-    "harga": "159000",
-    "coret": "233000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/13-09-2024/1726242224282_6841232",
-    "checkout_url": "https://lynk.id/gozalicorp/eDo4ABp"
-  },
-  {
-    "kat": "Bundle",
-    "nama": "Bimbingan Bundling Semua Produk (WA + Zoom)",
-    "desk": "Bundling semua produk plus bimbingan WhatsApp & Zoom sampai bisa; produk boleh dijual.",
-    "harga": "149000",
-    "coret": "500000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/03-04-2026/1775231518958_4011947.webp",
-    "checkout_url": "https://lynk.id/gozalicorp/9Qe3WLw"
-  },
-  {
     "kat": "Template",
     "nama": "Bundling Financial Pro & Paket Lengkap Produktif",
     "desk": "Paket template keuangan dan produktivitas siap pakai.",
@@ -685,18 +541,6 @@
   },
   {
     "kat": "Bundle",
-    "nama": "Paket 600+ Komik Digital",
-    "desk": "Koleksi 600+ komik digital pilihan.",
-    "harga": "249000",
-    "coret": "650000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/draft-products/26-02-2025/1740539283492_2361101",
-    "checkout_url": "https://lynk.id/gozalicorp/EpvJQv4"
-  },
-  {
-    "kat": "Bundle",
     "nama": "Bundling 10.000+ File Sablon DTF Eksklusif",
     "desk": "10.000+ file sablon DTF premium siap pakai untuk bisnis sablon.",
     "harga": "99000",
@@ -706,90 +550,6 @@
     "emoji": "",
     "img": "https://cdn.lynkid.my.id/products/07-12-2024/1733584695447_6980870",
     "checkout_url": "https://lynk.id/gozalicorp/3PRY3QG"
-  },
-  {
-    "kat": "MRR",
-    "nama": "Ribuan Video Affiliate Produk Terlaris Siap Pakai",
-    "desk": "Ribuan video produk terlaris siap pakai, hak jual kembali.",
-    "harga": "49000",
-    "coret": "83000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/28-06-2024/1719561562222_7646897",
-    "checkout_url": "https://lynk.id/gozalicorp/0AlnpL5"
-  },
-  {
-    "kat": "MRR",
-    "nama": "3000+ Video Affiliate Produk Terlaris",
-    "desk": "3000+ video produk terlaris siap posting, plus hak jual kembali.",
-    "harga": "35000",
-    "coret": "75000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/21-11-2024/1732200613282_1182557",
-    "checkout_url": "https://lynk.id/gozalicorp/rxq7791"
-  },
-  {
-    "kat": "MRR",
-    "nama": "7500+ Video Affiliate Produk Terlaris",
-    "desk": "7500+ video produk terlaris siap posting, plus hak jual kembali.",
-    "harga": "35000",
-    "coret": "75000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/12-10-2024/1728700375968_8486868.svg",
-    "checkout_url": "https://lynk.id/gozalicorp/qlgjnPN"
-  },
-  {
-    "kat": "MRR",
-    "nama": "7500+ Video Affiliate & Link Terlaris 2026",
-    "desk": "7500+ video produk terlaris plus link, gratis update & bonus.",
-    "harga": "35000",
-    "coret": "75000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/21-11-2024/1732200627200_3864037",
-    "checkout_url": "https://lynk.id/gozalicorp/dL0Oooa"
-  },
-  {
-    "kat": "MRR",
-    "nama": "3500+ Video Shopee Affiliate Terlaris",
-    "desk": "3500+ video produk Shopee terlaris, hak jual kembali.",
-    "harga": "39000",
-    "coret": "169000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/10-07-2024/1720592546893_9035682.svg",
-    "checkout_url": "https://lynk.id/gozalicorp/PVwQpvY"
-  },
-  {
-    "kat": "MRR",
-    "nama": "3000+ Video Affiliate Produk Terlaris (Faceless)",
-    "desk": "3000+ video produk terlaris siap posting, hak jual kembali.",
-    "harga": "15000",
-    "coret": "35000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/15-07-2025/1752568364531_2635523.webp",
-    "checkout_url": "https://lynk.id/gozalicorp/VxE8KnB"
-  },
-  {
-    "kat": "Template",
-    "nama": "Content Planner PRO 2026",
-    "desk": "Content planner lengkap dengan grup diskusi dan video tutorial.",
-    "harga": "79000",
-    "coret": "500000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/22-09-2025/1758526895618_8834781.webp",
-    "checkout_url": "https://lynk.id/gozalicorp/l4Jy1kl"
   },
   {
     "kat": "Template",
@@ -961,18 +721,6 @@
   },
   {
     "kat": "Template",
-    "nama": "Rumus Excel PPh 21 TER 2026 (Banyak Karyawan)",
-    "desk": "Template Excel hitung PPh 21 metode TER 2026 untuk banyak karyawan sekaligus.",
-    "harga": "299000",
-    "coret": "",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/22-12-2024/1734881670027_6945050",
-    "checkout_url": "https://lynk.id/gozalicorp/LGBNr1E"
-  },
-  {
-    "kat": "Template",
     "nama": "Catatan Harian Keuangan",
     "desk": "Template pencatatan keuangan harian yang rapi.",
     "harga": "119000",
@@ -994,54 +742,6 @@
     "emoji": "",
     "img": "https://cdn.lynkid.my.id/products/05-10-2023/1696473467557_4429740",
     "checkout_url": "https://lynk.id/gozalicorp/8LQX7n3"
-  },
-  {
-    "kat": "Ebook",
-    "nama": "Dampak Crypto Strategic Reserve – March Market Outlook",
-    "desk": "Analisis dampak Crypto Strategic Reserve terhadap pasar kripto.",
-    "harga": "97000",
-    "coret": "",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/05-03-2025/1741132390708_5767408",
-    "checkout_url": "https://lynk.id/gozalicorp/ryBj8rr"
-  },
-  {
-    "kat": "Tools",
-    "nama": "Software Arsitektur & Teknik Sipil + Materi Belajar",
-    "desk": "Kumpulan software arsitektur & teknik sipil terbaru, lengkap dengan video dan e-book.",
-    "harga": "99000",
-    "coret": "299990",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/16-01-2025/1736999942985_7592102",
-    "checkout_url": "https://lynk.id/gozalicorp/xaB7wlM"
-  },
-  {
-    "kat": "Tools",
-    "nama": "Indicator AI – Akses 1 Bulan",
-    "desk": "Akses 1 bulan indikator trading berbasis AI.",
-    "harga": "497500",
-    "coret": "700000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://w-lynk.b-cdn.net/lynk.id/products/06-06-2023/1686048728987_6592157.svg",
-    "checkout_url": "https://lynk.id/gozalicorp/xW62k9w"
-  },
-  {
-    "kat": "Tools",
-    "nama": "Indicator AI – Akses 1 Tahun + Tiket CT",
-    "desk": "Akses 1 tahun indikator trading berbasis AI, bonus tiket CT.",
-    "harga": "2498000",
-    "coret": "4000000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://w-lynk.b-cdn.net/lynk.id/products/06-06-2023/1686025488239_9014459.svg",
-    "checkout_url": "https://lynk.id/gozalicorp/Gb7MLLj"
   },
   {
     "kat": "MRR",
@@ -1090,30 +790,6 @@
     "emoji": "",
     "img": "https://cdn.lynkid.my.id/products/19-03-2025/1742359023171_9201407",
     "checkout_url": "https://lynk.id/gozalicorp/y9O67xk"
-  },
-  {
-    "kat": "Database",
-    "nama": "Database Supplier Terlengkap",
-    "desk": "Daftar kontak supplier berbagai kategori untuk mulai jualan.",
-    "harga": "10000",
-    "coret": "30000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/19-03-2025/1742358827598_2010967",
-    "checkout_url": "https://lynk.id/gozalicorp/p1rKD2V"
-  },
-  {
-    "kat": "Database",
-    "nama": "Database Supplier Tokopedia",
-    "desk": "Daftar supplier Tokopedia untuk reseller & dropshipper.",
-    "harga": "10000",
-    "coret": "30000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/19-03-2025/1742361270167_8185546",
-    "checkout_url": "https://lynk.id/gozalicorp/qqleXRD"
   },
   {
     "kat": "Template",
@@ -1222,18 +898,6 @@
     "emoji": "",
     "img": "https://cdn.lynkid.my.id/products/19-03-2025/1742360386474_9268231",
     "checkout_url": "https://lynk.id/gozalicorp/mmVAGPe"
-  },
-  {
-    "kat": "Bundle",
-    "nama": "WP Plugin Premium",
-    "desk": "Kumpulan plugin WordPress premium untuk website kamu.",
-    "harga": "15000",
-    "coret": "30000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/19-03-2025/1742360528149_4418201",
-    "checkout_url": "https://lynk.id/gozalicorp/bL4xnwW"
   },
   {
     "kat": "Template",
@@ -1402,139 +1066,5 @@
     "emoji": "",
     "img": "https://cdn.lynkid.my.id/products/20-11-2024/1732059828183_5031260",
     "checkout_url": "https://lynk.id/gozalicorp/loYWvOj"
-  },
-  {
-    "kat": "PLR",
-    "nama": "Canva Course PLR",
-    "desk": "Kursus desain Canva lengkap dengan hak label pribadi (PLR).",
-    "harga": "15000",
-    "coret": "30000",
-    "note": "File langsung terkirim",
-    "aksi": "Beli",
-    "emoji": "",
-    "img": "https://cdn.lynkid.my.id/products/19-03-2025/1742357816103_6226342",
-    "checkout_url": "https://lynk.id/gozalicorp/5pyrEn7"
-  },
-  {
-    "kat": "Otomasi",
-    "nama": "Paket Otomasi Bisnis",
-    "desk": "Starter, Growth, atau Custom — otomasi laporan, chat WhatsApp, notifikasi, sampai integrasi aplikasi. Mulai dari audit proses gratis.",
-    "harga": "Mulai Rp1 jt",
-    "coret": "",
-    "note": "Audit gratis",
-    "aksi": "Lihat Paket",
-    "emoji": "⚡",
-    "img": "Folder%20img/ai-tools/paket-otomasi-bisnis.jpg",
-    "checkout_url": "https://gozalicorp.my.id/otomasi.html"
-  },
-  {
-    "nama": "Paket Konten Medsos Rintisan",
-    "kat": "Jasa",
-    "harga": "Rp1.500.000",
-    "coret": "",
-    "desk": "Akun mulai hidup, 1 platform. 12 desain feed atau carousel, 1 platform (Instagram atau Facebook), Caption dan hashtag.",
-    "img": "Folder%20img/ai-tools/konten-medsos-rintisan.jpg",
-    "emoji": "🎬",
-    "note": "per bulan",
-    "aksi": "Pesan"
-  },
-  {
-    "nama": "Paket Konten Medsos Tumbuh",
-    "kat": "Jasa",
-    "harga": "Rp3.500.000",
-    "coret": "",
-    "desk": "30 hari konten, Instagram dan TikTok. 20 desain feed atau carousel, 8 reels atau video TikTok, Instagram dan TikTok.",
-    "img": "Folder%20img/ai-tools/konten-medsos-tumbuh.jpg",
-    "emoji": "🎬",
-    "note": "per bulan",
-    "aksi": "Pesan"
-  },
-  {
-    "nama": "Paket Konten Medsos Pro",
-    "kat": "Jasa",
-    "harga": "Rp6.000.000",
-    "coret": "",
-    "desk": "Jangkau lebih banyak platform. 30 desain feed atau carousel, 16 reels atau video pendek, Instagram, TikTok, Facebook.",
-    "img": "Folder%20img/ai-tools/konten-medsos-pro.jpg",
-    "emoji": "🎬",
-    "note": "per bulan",
-    "aksi": "Pesan"
-  },
-  {
-    "nama": "Paket Konten Medsos Penuh",
-    "kat": "Jasa",
-    "harga": "Rp10.000.000",
-    "coret": "",
-    "desk": "Produksi, posting, dan interaksi diurus. 30 desain dan 24 video pendek, Instagram, TikTok, Facebook, Threads, YouTube Shorts, Posting otomatis terjadwal.",
-    "img": "Folder%20img/ai-tools/konten-medsos-penuh.jpg",
-    "emoji": "🎬",
-    "note": "per bulan",
-    "aksi": "Pesan"
-  },
-  {
-    "nama": "Chatbot WhatsApp",
-    "kat": "AI",
-    "harga": "Rp1.000.000",
-    "coret": "",
-    "desk": "AI Agent auto-reply 24/7. Balas pesan pelanggan otomatis 24/7, Jawaban stok, harga, jam buka, alamat, Katalog produk atau jasa.",
-    "img": "Folder%20img/ai-tools/chatbot-whatsapp.jpg",
-    "emoji": "🤖",
-    "note": "setup sekali bayar + Rp350.000 per bulan",
-    "aksi": "Konsultasi"
-  },
-  {
-    "nama": "Otomasi Toko Online",
-    "kat": "AI",
-    "harga": "Rp5.000.000",
-    "coret": "",
-    "desk": "Chat, pesanan, tagihan, laporan. Semua isi paket Chatbot Dasar, Pencatatan pesanan otomatis, Tagihan dan link bayar (QRIS, e-wallet).",
-    "img": "Folder%20img/ai-tools/otomasi-toko-online.jpg",
-    "emoji": "🤖",
-    "note": "setup sekali bayar + Rp1.000.000 per bulan",
-    "aksi": "Konsultasi"
-  },
-  {
-    "nama": "Chatbot Bisnis",
-    "kat": "AI",
-    "harga": "Rp10.000.000",
-    "coret": "",
-    "desk": "Banyak alur, banyak tim. Beberapa nomor dan tim admin, Integrasi API dan sistem yang ada, Dashboard percakapan dan laporan.",
-    "img": "Folder%20img/ai-tools/chatbot-bisnis.jpg",
-    "emoji": "🤖",
-    "note": "mulai dari, ditambah Rp2.000.000 per bulan, final setelah konsultasi",
-    "aksi": "Konsultasi"
-  },
-  {
-    "nama": "Aplikasi AI: Mini App",
-    "kat": "Jasa",
-    "harga": "Rp5.000.000",
-    "coret": "",
-    "desk": "Satu fungsi yang langsung terasa manfaatnya. Form pesanan, booking, atau katalog online, Data masuk ke Google Sheets atau WhatsApp, Tampil rapi di HP dan komputer.",
-    "img": "Folder%20img/ai-tools/aplikasi-ai-mini-app.jpg",
-    "emoji": "🧩",
-    "note": "estimasi 5 sampai 10 hari kerja",
-    "aksi": "Konsultasi"
-  },
-  {
-    "nama": "Aplikasi AI: Web App",
-    "kat": "Jasa",
-    "harga": "Rp15.000.000",
-    "coret": "",
-    "desk": "Sistem kecil dengan login, data, dan fitur AI. Login pengguna dan hak akses, Database dan dashboard laporan, Fitur AI: jawab pertanyaan, ringkas data, buat konten.",
-    "img": "Folder%20img/ai-tools/aplikasi-ai-web-app.jpg",
-    "emoji": "🧩",
-    "note": "mulai dari, estimasi 3 sampai 5 minggu",
-    "aksi": "Konsultasi"
-  },
-  {
-    "nama": "Sistem Kustom & IT Perusahaan",
-    "kat": "Jasa",
-    "harga": "Rp50.000.000",
-    "coret": "",
-    "desk": "Sesuai alur kerja perusahaan atau instansi. Analisis proses dan rancangan sistem, Integrasi API dan aplikasi mobile bila perlu, Keamanan, cadangan data, dan maintenance.",
-    "img": "Folder%20img/ai-tools/sistem-kustom-it-perusahaan.jpg",
-    "emoji": "🧩",
-    "note": "mulai dari, setelah analisis kebutuhan",
-    "aksi": "Konsultasi"
   }
 ]
