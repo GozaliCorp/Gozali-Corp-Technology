@@ -1,5 +1,85 @@
 [
   {
+    "judul": "Agrinas Palma dan BSSN Bersinergi Amankan Jutaan Hektare Lahan",
+    "kategori": "Keamanan",
+    "ringkasan": "Agrinas Palma menjalin kerja sama dengan BSSN untuk mengamankan lahan seluas 4,1 juta hektare.",
+    "tanggal": "2026-12-19",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRGJ5NFFpUThFUllqaEowcjFFYzFudVFzQVZmVm1jc1NCaXBwc1B2MEk2TloxRDA2UHZDMVNBMlN4SHRaRFVfb0E0cHRiYURGWGhybEFVMW9NR0tCdkhUT3hPa2JUT2o1U21mLWZ4LWhtOTA5Nzc3Z21UU2ZaY25ZQ1lKY3VJUEltWkNWQ0UxTmNCN2NXcFY2MDRn0gGfAUFVX3lxTE44MkJyVWJUMkJqbGh4UFBhY2MtRkdVajk5U2xZTGE2MS1YcHRzc01LdDFyM0U3ZFBDZVJBNk8xMVJfNUFFUmJ6X1E4VDBORk9jSC1DRkczcTUwNGk3eDhEdGdoUHpTbGRiQTFSbjdJOUZkSVZ3UWNQVU40eEpJeTZDUkNSbEdVSzZiZVlyR1k1RFdSRXNwUFR2YVlQQ0doRQ?oc=5",
+    "sumber": "Warta Ekonomi"
+  },
+  {
+    "judul": "Amerika Serikat Pertimbangkan AI untuk Pengendalian Lalu Lintas Udara",
+    "kategori": "AI",
+    "ringkasan": "Pemerintah AS tengah mengkaji penerapan kecerdasan buatan guna meningkatkan efisiensi kontrol lalu lintas udara.",
+    "tanggal": "2026-12-19",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXVRX0VsLTBoN3JaSHBHRjRRRkotbWpnNHNDOTNhUDJHTFZiU0tpMnludDloMEtyMUNDM2luT1RaWGlUUjEzSHV6czA1S1BsUVRYZi1RS1NNOHFMVm5md0tkbFBJZU1EU1dTRUxITGZHT1loN0NyeFlmdUp1WTl5bnF0cDU3RDF2XzRiZlNMS2ZIZw?oc=5",
+    "sumber": "Vietnam.vn"
+  },
+  {
+    "judul": "MLV Teknologi Hadirkan Rumah Inovasi BRIN Melalui Experience Center",
+    "kategori": "Startup",
+    "ringkasan": "MLV Teknologi membangun sebuah pusat pengalaman untuk menampilkan inovasi Indonesia di Rumah Inovasi BRIN.",
+    "tanggal": "2026-12-19",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcnZVZ3hYMy11Rk1nOFBUeGllNFdyakpFazBXaDRWZ01zblo1UGRVeU5EWUFncWlIU3hDRGhQOEF1WVFKRDdwOXh6dk0xSWJhd3l2Q0RweVNHQm15NURqSTdOemtEV1Y5dmVIUUR5YkVBUzBBZU8tQm5QT0tuZGxPUTZDbUsyTWhsa0k1ZFNJSHZSU2V4dEhSZzUyWFR3ZEJSQVhIemhMQ2N1YVVCbHc?oc=5",
+    "sumber": "Purnamanews.com"
+  },
+  {
+    "judul": "Erafone Permudah Pembelian Gadget dengan Opsi Online dan Ambil di Toko",
+    "kategori": "Gadget",
+    "ringkasan": "Erafone menawarkan kemudahan belanja gadget secara daring, dengan pilihan pengiriman atau pengambilan langsung di gerai.",
+    "tanggal": "2026-12-19",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlVwTDh3OGlyaE5sd3QteHFRR2s4cjdQZEFmelpjakVGOGdFV29tb2ViYldfR2xIUVJyeVNTOTF6S2piODhGX1lGQnZJMVkwVWxIYWtYc2lISTA5NTU1WThPR1k4cU9xS3ZCSE91OWJ6bTBuajBfQ2JrdGFGVVRRbUdOekRTcEgxUUtCTGpWWlJhLTg?oc=5",
+    "sumber": "gadget.qoo10.co.id"
+  },
+  {
+    "judul": "Layanan AI Ciptakan Pendapatan Baru, Jaringan Optik Modern Jadi Kunci",
+    "kategori": "AI",
+    "ringkasan": "Survei menunjukkan layanan AI berpotensi membuka sumber pendapatan baru bagi operator telekomunikasi.",
+    "tanggal": "2026-12-19",
+    "baca": 4,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc1FKU3VHcHB3QWFCcjN4M2c5TC1UcVNfM1Y4Rk5UZ2ZsbUdhZWhJX3Vxak45M2hlYnFYRndyVGhodGNPQW9IUkRVcTlGd3JqY2ROU0xYZVBuX3JLUFhCUngtalNKRlIyQ0k4M0ZmbFR4SjJoSm9EQ2F5Mi1Zd1RONjNCVmNrd3JGck4zX0xzeVU4Q3dMWkdjeEYwenFnYzhRM0VPSTNrVXJfZG54YkNSSjlhM1ZSQWdWbG5CTG5Md1pYdw?oc=5",
+    "sumber": "Hybrid.co.id"
+  },
+  {
+    "judul": "Menaker Ajak Industri dan Serikat Pekerja Hadapi Perubahan Teknologi",
+    "kategori": "Startup",
+    "ringkasan": "Menteri Ketenagakerjaan mendorong kolaborasi erat antara industri dan serikat pekerja dalam menghadapi dinamika teknologi.",
+    "tanggal": "2026-12-19",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOEhkWjdsU2R4eE52dHZHaHdHT0JucFhHQmxmalo1NWI3ZFFZallhMS1Vd1lVT2VFN3NQTEtXc1I5OGRCYmNyR0pRc0JMWnd4Vm9QWFBRd1EtNzhyNzJoYzktMDd2UjU3RDZUb1UtVC1aZFhpckZGT29OVW9OUVVuWHlvVThjRHo4bzJfOUxwblVGZndiS0FudkVpd3AyUG1tcGZUdWxDeGl4VnB1WWhJSkVXWUxJY0FFeXp4XzlPTkJXdExCeEx4MUF3?oc=5",
+    "sumber": "RiauEditor.com"
+  },
+  {
+    "judul": "Erafone Berikan Panduan Belanja Gadget Online dan Ambil di Toko",
+    "kategori": "Gadget",
+    "ringkasan": "Erafone menyediakan panduan lengkap bagi konsumen yang ingin berbelanja gadget secara online dan mengambilnya di toko.",
+    "tanggal": "2026-12-19",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByWTdGT0hYZFVTS2diUUgzWHNZanFkeUN6a0pLOG5TLTdld1prbUpKUWg2Wlc2bnc2Wm9PTWVvLVBIeFEtZmtJMEQwOGhBSHBoaTR5RkJma092Mk1icHhGS2RMUTZ3ejgzdGFR?oc=5",
+    "sumber": "BeritaJejaring.co.id"
+  },
+  {
+    "judul": "Erafone Tawarkan Kemudahan Belanja Gadget Online Sekaligus Ambil di Toko",
+    "kategori": "Gadget",
+    "ringkasan": "Erafone kini memfasilitasi konsumen untuk membeli gadget secara online dan mengambilnya langsung di gerai terdekat.",
+    "tanggal": "2026-12-19",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0eXpKdWE3N21FQ0x1bUpWUXNtU1lSLXpLUW84cFktQ2NGUGpLMWFPNEJ2RlpCWTE1aUZVVXFxZ3p3YkZnbHNkR1pNYnNiV1c3YVNSUm5raVhhWnZkb0hr?oc=5",
+    "sumber": "Peradaban.id"
+  },
+  {
     "judul": "Indonesia Manfaatkan Forum G20 untuk Dorong Pengembangan AI Nasional",
     "kategori": "AI",
     "ringkasan": "Diplomasi G20 membuka peluang bagi Indonesia untuk memperkuat ekosistem kecerdasan buatan di dalam negeri.",
@@ -158,85 +238,5 @@
     "img": "",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaGhUNmg5R1gwWHZGSGVpM0UzbGwzbS0yY0pRUUpBbmVTRGNBb2ZvMEpBR2x6ZDZ3MF9SRjBjQ1dYTkc0SE80OC1mMWZaRjZEYzJRdGZTa2VyZHNvYW96WnpIY2poNkNOeUhKRDN3TGRsZ25FcWlkeThoM1l0NWk1eVRENVV4Sy16SUI2T1ltanhEY3ZvS2EwRVdfLWV0Vkt2T1E?oc=5",
     "sumber": "Fajar Bali"
-  },
-  {
-    "judul": "LG Tingkatkan Mesin Cuci dengan AI untuk Perawatan Pakaian dan Lingkungan",
-    "kategori": "AI",
-    "ringkasan": "LG mengintegrasikan kecerdasan buatan pada mesin cuci terbarunya untuk memberikan perawatan optimal pada pakaian sekaligus mengurangi dampak mikroplastik.",
-    "tanggal": "2026-12-18",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV2poSTdqQ3NyZUQ1UTRxSk5hQWpWM1JicXEwLTFHbHh0QjhNbktsXzVqS2xYbUJmNnNpRGhfbUlrM0x1VW8zbTZLMnJZekppTkZfWHZYdk1Sa0R3WlVScmxJeENkbzNOTGM2NGNZZFlndzNGd0lhNmVkNG5JclhHREhjRjcyUHdkWUNvZFNoanJVUGtvYzBDRVRDYnlYZElsaHB0dVpB?oc=5",
-    "sumber": "Koran Bernas"
-  },
-  {
-    "judul": "Gemini Titanium: AI Canggih Ungkap Ratusan Kerentanan Keamanan Siber",
-    "kategori": "AI",
-    "ringkasan": "Model kecerdasan buatan Gemini Titanium berhasil mendeteksi lebih dari seratus celah keamanan siber yang belum diketahui sebelumnya.",
-    "tanggal": "2026-12-18",
-    "baca": 4,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHI1cjEzdkxBc2QyMVU4WHYwODJDZGtXSVR4THhFVzlQNVdkUEVPU2lqRk1FdHRjMWF4bU15UGtDY2pFdS14OERKTG9DMnMzbnFtVVhKQm94bW5YS1BVSm5LdHV1VWxqclVkWFNyUEgwZjQ1dEo3aXk4OHMzb2xmSkpnLWx6VXNvRF91TUltX3AteHRaM1hXZnV2NXVZX2hCd1NrdlFRSEViU2Z5anVTako5YXdwYkFnV3M4OS1xcnlMMDhFZWY1ek83MA?oc=5",
-    "sumber": "Berita Nasional - Media Pencerah Bangsa"
-  },
-  {
-    "judul": "Kontroversi AI Diprediksi Guncang Industri Film Hollywood Tahun 2026",
-    "kategori": "AI",
-    "ringkasan": "Industri perfilman Hollywood diperkirakan akan menghadapi berbagai isu kontroversial terkait penggunaan kecerdasan buatan dalam beberapa tahun mendatang.",
-    "tanggal": "2026-12-18",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGY0NGVBUXZLaXVHRGxvZ19DMlJSZ3Z5U0xzYklTeXJKa2ttdUxjaVdaMzVpaVNGT0FoRGhYcG9fQ0ZOMUdzN1RrWDJNVVVXRmt2LVpvX0tyclNTQVpMV2g3ZmhkTEx6YVZEUU5mSGZxNGxpejRjVlYyVUltODJJYg?oc=5",
-    "sumber": "Vietnam.vn"
-  },
-  {
-    "judul": "PWI Jateng Ingatkan Jurnalis Utamakan Verifikasi di Era AI",
-    "kategori": "AI",
-    "ringkasan": "Persatuan Wartawan Indonesia Jawa Tengah mengingatkan para jurnalis untuk tidak mengorbankan akurasi demi kecepatan di tengah perkembangan teknologi AI.",
-    "tanggal": "2026-12-18",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZ2Njbm5VRUxxRllHcWNaYkgxdGtBb2JyMm9WeF9fcWlmdC1aSUpudDBQa1psRVlQQ2tQSURFVnNSbUJTY1p0QTNkU19tMmkzYi14RTV4endxXzF3QlZ6SlhNWW1FVWtkeG4xak5Ca3JfZ0huYk9JQnRaejBNWTB6S1lDdkNoNWZqWGpQdkEzLUJtcl9fQ0NGcllEM0NUMTFkbUVMMVFtOVdUdWdoNjlLTjhRUktIMVhkOV9wVGdnWHYtWE1sZG52YjFzYXdqMm5zZm5R0gHYAUFVX3lxTE12cU1TVW9IMDB1RDRUQThhMy1zQW9oVEJ0UEpGdmdGZzVZcGY5ak5XeWlBOV9pQ0g2d3JfM1pwWTVtRWZYZHRSVnl0UWtVQkJMWFVqT1ZTbk5GcGxXb09ZQXd4clF0VlVSUnp5TmstMVBZRXpPRG9XeHFudjNnVzNRTlVJc2M5ZlA5ZTctY0dHdzc1UEE3akhFNHhnWTAtOEI1OXlSaG5kYkh4Y2s5TlJnMzJVMXhWOGdzc3E0TkYzbHZJRjRRamNDWEl6eUdib3lOTkNOY1N0dw?oc=5",
-    "sumber": "Suara Merdeka"
-  },
-  {
-    "judul": "Meta Berencana Investasi AI di Indonesia, Fokus Dukung UMKM",
-    "kategori": "AI",
-    "ringkasan": "Meta mengungkapkan niatnya untuk menanamkan investasi pada sektor kecerdasan buatan di Indonesia, dengan sasaran utama membantu Usaha Mikro, Kecil, dan Menengah.",
-    "tanggal": "2026-12-18",
-    "baca": 4,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaVdpcHNSajZYY0t1NmpTLTVpR0tDOWRxd0NKRm5wSEVwQkNyTkxjVEZUNVhYMGROSUhzWHNHWU1TOEZLdnlMUEhWTEl1Q3hhMEwwbWc5c2cyODd6U0RfUjJCMEdVYjJBVDVWQW5yNV9VZWMzSjVxaXp6UnU4S0JBRk9xMkItSU04clZfVnN3bEY2cXBzU2FZQnd5bzRBRTlZdi1EMlFoYmV2aHBZcXlLd0U0dGZmSjA0?oc=5",
-    "sumber": "Bisnis Tekno"
-  },
-  {
-    "judul": "Harga Ponsel Diprediksi Naik, Minat Konsumen Tetap Tinggi",
-    "kategori": "Gadget",
-    "ringkasan": "Meskipun diprediksi mengalami kenaikan harga pada tahun 2027, minat masyarakat terhadap pembelian ponsel diperkirakan tidak akan surut.",
-    "tanggal": "2026-12-18",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDFuTmdTRkQzTUJzM3FSa3hfYjNjdzZ3Q1BFbzdIYjlxdlJQU0pwSHNZaHlGWFFUVTRkUE8zM2FmX214YzFwa0JqN1BiV01CX2dyUHhURXhUOTY2RlllR3ZPUXhxQUdON0lRV0g5RjlWbTAybmNuWDNIZ2xjQmRCN2Z4S3htZnB5Q2RzNlpQOWlGSVUyU1BmT1JQeFlCWDJJVXI4N0hfUUFyRl8zMjI1T0VaQmVLRHZ2Umc?oc=5",
-    "sumber": "Suara.com"
-  },
-  {
-    "judul": "Teknologi Digital Tingkatkan Pendidikan dan Kesehatan di Dak Lak",
-    "kategori": "Internet",
-    "ringkasan": "Transformasi digital menjadi kunci dalam mengatasi tantangan pembangunan, khususnya dalam sektor pendidikan dan layanan kesehatan di wilayah Dak Lak.",
-    "tanggal": "2026-12-18",
-    "baca": 4,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQXNxc1hQUUNTSGF5VVE4TXJJUmkyVG50YUFMa2Y5Y1JXY2MtdkF3ZGc0bmljZzg5Smo5UVNxXzUtZUY1RGk3Y3FTeHBSYWpEVmtaY21Rc25pV0hoY0tFSDNHN0pCbWRCdjFPTVRuNGxyWEVqaHhocHQ3QWRYRUdTNU9hM25jVmtRX3NUbl9mYVZoS3huaTFIeTFqYmF1VlR4Q3lEN3ZhZmxnUFN0N29Gbjk5Z1hqb2NkbXF1UElKVFJuSjE3allQNEhFSHdTbzQwRGhkWQ?oc=5",
-    "sumber": "Vietnam.vn"
-  },
-  {
-    "judul": "Google Luncurkan Gemini Titanium untuk Penguatan Keamanan Siber",
-    "kategori": "AI",
-    "ringkasan": "Google memperkenalkan Gemini Titanium, sebuah model kecerdasan buatan yang dirancang khusus untuk memperkuat pertahanan dalam menghadapi ancaman keamanan siber.",
-    "tanggal": "2026-12-18",
-    "baca": 4,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMlBEVWp2LWl5cWZRYkZEbU5LVFVpZDZ3MWtJVW5rdHhFVFlETnZoYklRbmtGdTZSUUYyOUg1NnZNWVB1emdqR0Jic1pPNWVrbDB5TmxVX3Z6akJuRU1rSnpwYVJJeVM3UGx1NTBPS3BJY25ldlJIT0s5RkpUNmFsa1kzZmIzeER4dGRlMjhB?oc=5",
-    "sumber": "Pluang"
   }
 ]
