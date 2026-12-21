@@ -190,6 +190,7 @@ a.marquee-item:hover::after{background:#fff}
 
 /* ---------- Solutions ---------- */
 .cards-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.cards-3.four{grid-template-columns:repeat(2,1fr)}
 .sol-card{position:relative;display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:32px 28px 28px}
 .sol-card .who{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--paper);color:var(--ink);margin-bottom:22px}
 .sol-card h3{font-size:23px;margin-bottom:12px}
@@ -415,6 +416,7 @@ footer .pay b{color:#fff;font-weight:600}
   .hero-grid{grid-template-columns:1fr;gap:48px}
   .flow{max-width:520px}
   .cards-3{grid-template-columns:1fr;max-width:560px}
+  .cards-3.four{grid-template-columns:1fr}
   .sol-card.featured{transform:none}
   .why-grid{grid-template-columns:1fr;gap:48px}
   .steps{grid-template-columns:1fr 1fr;gap:36px 28px}
@@ -779,7 +781,7 @@ body{font-size:16.5px}
 <section id="home" class="hero dark has-marquee">
   <div class="marquee hero-marquee">
     <div class="marquee-track">
-      <a class="marquee-item" href="otomasi.html">Otomasi &amp; Konten AI UMKM</a><a class="marquee-item" href="otomasi.html">Langganan AI &amp; Cloud Resmi</a><a class="marquee-item" href="otomasi.html">IT Support Bulanan</a><a class="marquee-item" href="#shop">AI Tools siap pakai</a><a class="marquee-item" href="#shop">E-Book Premium</a><a class="marquee-item" href="#shop">Bundling Hemat</a><a class="marquee-item" href="#edukasi">Belajar Gratis</a>
+      <a class="marquee-item" href="otomasi.html">Otomasi &amp; Konten AI UMKM</a><a class="marquee-item" href="otomasi.html">Langganan AI &amp; Cloud Resmi</a><a class="marquee-item" href="otomasi.html">IT Support Bulanan</a><a class="marquee-item" href="otomasi.html#appweb">Aplikasi AI &amp; Website Custom</a><a class="marquee-item" href="#shop">AI Tools siap pakai</a><a class="marquee-item" href="#shop">E-Book Premium</a><a class="marquee-item" href="#shop">Bundling Hemat</a><a class="marquee-item" href="#edukasi">Belajar Gratis</a>
     </div>
   </div>
   <div class="wrap hero-grid">
@@ -819,7 +821,7 @@ body{font-size:16.5px}
       <h2>Satu mitra untuk otomasi, langganan AI/cloud, dan IT support</h2>
       <p>Dipilih berlangganan bulanan supaya sistem terus dipantau dan diperbaiki, bukan sekali kerja lalu ditinggal.</p>
     </div>
-    <div class="cards-3 reveal">
+    <div class="cards-3 four reveal">
       <div class="sol-card featured">
         <span class="tag-rec">Paling diminati</span>
         <span class="who"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 11-14h-7l0-6z"/></svg></span>
@@ -854,6 +856,17 @@ body{font-size:16.5px}
         </ul>
         <a href="otomasi.html#itsupport" class="btn btn-line-dark">Lihat paket IT support</a>
       </div>
+      <div class="sol-card">
+        <span class="who"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 9l-5 3 5 3M16 9l5 3-5 3M13 5l-2 14"/></svg></span>
+        <h3>Pembuatan Aplikasi AI &amp; Website</h3>
+        <p>Website, toko online, atau aplikasi/chatbot AI custom sesuai kebutuhan usaha — dibangun dari nol, bukan template jadi.</p>
+        <ul class="feat">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Desain custom sesuai brand</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Kode &amp; hak pakai jadi milik Anda</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Opsi perawatan bulanan</li>
+        </ul>
+        <a href="otomasi.html#appweb" class="btn btn-line-dark">Lihat paket aplikasi &amp; website</a>
+      </div>
     </div>
 
     <div class="bento reveal" style="margin-top:40px">
@@ -881,6 +894,12 @@ body{font-size:16.5px}
         <h3>Produk Digital (Pelengkap)</h3>
         <p>E-book, template, AI Tools, dan bundling siap pakai, mulai Rp10 ribu, sebagai pelengkap jasa utama kami.</p>
         <a href="#shop" class="pillar-link">Lihat etalase →</a>
+      </div>
+      <div class="pillar">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 9l-5 3 5 3M16 9l5 3-5 3M13 5l-2 14"/></svg></span>
+        <h3>Pembuatan Aplikasi AI &amp; Website</h3>
+        <p>Website, toko online, atau aplikasi/chatbot AI custom dari nol, lengkap dengan opsi perawatan bulanan.</p>
+        <a href="otomasi.html#appweb" class="pillar-link">Lihat paket →</a>
       </div>
     </div>
   </div>
@@ -1049,6 +1068,7 @@ body{font-size:16.5px}
         <ul>
           <li><a href="#layanan">Layanan</a></li>
           <li><a href="otomasi.html">Otomasi &amp; Langganan</a></li>
+          <li><a href="otomasi.html#appweb">Aplikasi AI &amp; Website</a></li>
           <li><a href="#shop">Produk Digital</a></li>
           <li><a href="#edukasi">Belajar Gratis</a></li>
           <li><a href="#berita">Berita</a></li>
