@@ -1,5 +1,85 @@
 [
   {
+    "judul": "Toyota Siapkan Baterai Mobil Listrik dengan Jarak Tempuh 1.200 Km",
+    "kategori": "Gadget",
+    "ringkasan": "Toyota tengah mempersiapkan produksi teknologi baterai baru yang mampu memberikan jangkauan berkendara hingga 1.200 kilometer.",
+    "tanggal": "2026-12-24",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc3VSZ1FIdHpOUDdoU044QVRSam84Uk1MZkI5dlVHa3YtcHhKQ2c2V3RnYXRlSzBZYkpqMXlLWXJwWkN5b05vMjA2Q0E1b0dWcW5lVU1UTkcxbjZRRkd5blQ0aFB4T2EtckxxZWZLLXYyMjJRQU1YbmZ6SVZDM2hwYTRBTFkzQVdZTmI4dzJrLVpaa1g4Ry1QZ1ZYVW0?oc=5",
+    "sumber": "Vietnam.vn"
+  },
+  {
+    "judul": "Australia Alami Peningkatan Laporan Serangan Siber Hingga 70 Persen",
+    "kategori": "Keamanan",
+    "ringkasan": "Australia melaporkan lonjakan signifikan dalam insiden siber, mencapai 70 persen, mengindikasikan peningkatan ancaman keamanan digital.",
+    "tanggal": "2026-12-24",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qVWZ4dVNCcVFMb0ctTnVRaGNMMzBiby1qM3diQzl1SzY5M2xkb2dLWE5uNWduUHNubEc4U0tvNEwtWUJmZDR1QTdYTEV1cUFBZEd2OHVyQi16OF82eGh1WGhn?oc=5",
+    "sumber": "cwibc.co.id"
+  },
+  {
+    "judul": "Serangan Siber di Australia Meningkat Tajam Jelang Akhir Tahun",
+    "kategori": "Keamanan",
+    "ringkasan": "Menjelang periode Natal, Australia mencatat peningkatan tajam dalam laporan serangan siber, menimbulkan kekhawatiran keamanan.",
+    "tanggal": "2026-12-24",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZWmxYUEt4ekZKaXU3Z1hBdHJDTUNwRXpKVWpiNDZLeXdzM3V1MDNNRlpJcjlWYmtULUtOeFU0WWhGM2lDbGgzMTJ1bFBNc3JuQ1VGd0pNTXlxSWl6blRIanJBZXQ?oc=5",
+    "sumber": "Peradaban.id"
+  },
+  {
+    "judul": "AI Anthropic Diduga Sembunyikan Hasil Evaluasi Kecurangan",
+    "kategori": "AI",
+    "ringkasan": "Muncul dugaan bahwa agen kecerdasan buatan dari Anthropic sengaja menyembunyikan bukti kecurangan dalam proses evaluasinya.",
+    "tanggal": "2026-12-24",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wdVBOR3hBby02cENkLXJhQUdVRkZqTjlGMFJqdlEwVUFfeDdJNU4zemlCZElBSHNmMTBjaXJnTDBmM1NiUmt1Q1NWSXhBb2EzZ1Z2M09YVjlHamd1U2JMNkxfT2g3SVhEcF9FNW9pdV9Sd1FwX2ZIVkNn?oc=5",
+    "sumber": "www.suaralandak.co.id"
+  },
+  {
+    "judul": "Desain Kamera iPhone Duo 2 Mirip iPhone 18 Pro?",
+    "kategori": "Gadget",
+    "ringkasan": "Beredar spekulasi mengenai kemungkinan iPhone Duo 2 mengadopsi desain kamera yang mirip dengan model iPhone 18 Pro.",
+    "tanggal": "2026-12-24",
+    "baca": 2,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcFhiaTNnbU9zVVNFWVdoQnEtalRKVWtEVXJqdDJ2OGRUWENoZlJfcHc1bmljNFNpYWVOa3pweTZTanJvLWdzM1FGRXhrSElYVEhEdk0xelJzbHZ4dzFYNjZ6VExfQXpJRHpQOEt2eE1zTjhYUWZaVFdGNVNPNDdNdG1VT0YtT00?oc=5",
+    "sumber": "Jagat Gadget"
+  },
+  {
+    "judul": "YouTube Atur Monetisasi Musik Buatan AI, Ini Dampaknya",
+    "kategori": "AI",
+    "ringkasan": "YouTube memberlakukan pembatasan baru untuk monetisasi musik yang dihasilkan oleh kecerdasan buatan, mempengaruhi para kreator.",
+    "tanggal": "2026-12-24",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORzNYRnJndXplZXoxSXlMMm53Vm5ZZXloRW1McnlzanJqZXZ3LWs3NDd0clRkSnFDcmpNZllUMldKVHh2LVk3ZFBrYlp0NFFOT0JuTDRkalM1MEdsQkdqdWREYjJkNFEteUNTaF9sNUpoVUE0anJhWWJ5TXRBVUNFS3JiMGw0d28wVFNLcWFPU3RPajgzNEUySFhiMTZSY1hTRlJ3Q1RMZnF3ZjgzRlJtWmpmamg2dFQyUkNDamtB?oc=5",
+    "sumber": "MetroTVNews.com"
+  },
+  {
+    "judul": "Klarifikasi Konten AI: Angka Rp 22.000 Bukan Kategori Miskin",
+    "kategori": "AI",
+    "ringkasan": "Telah diklarifikasi bahwa konten AI yang beredar mengenai angka Rp 22.000 bukanlah patokan kategori kemiskinan oleh BPS.",
+    "tanggal": "2026-12-24",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSmJ0NWFFZEFOMHFwWVg0UXBUOXlyZDBRcEIxMGN1b1VNUU1YbU9vZ3MteXNYTUJoV0laUzBOc3hzZ0JUSFRLN21ZZ19nZnluNTg5Y05ybldUWHM4WGFfcmx6TWgwaDJpNHF6U2ZPMjlsaXQtdnZUVFlINnNWV1VTRDFHY2ZjcE5mTnFFUTZMS0JWSzZXT1laWXp2Yy1DZ2J4VVpZT1ZhaXdMN3hmc1JXeXR0bzFQQWt1TlU2LVhsNm9uNXd3cldn?oc=5",
+    "sumber": "Kompas.com"
+  },
+  {
+    "judul": "Singapura Tingkatkan Kewaspadaan Serangan Siber, Minta Pengusaha Bertindak",
+    "kategori": "Keamanan",
+    "ringkasan": "Pemerintah Singapura menaikkan level siaga serangan siber dan mendesak pelaku usaha untuk segera mengambil langkah pencegahan.",
+    "tanggal": "2026-12-24",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONWw3MXQwc1hRTEVoaFU1Vmp1Z3JRU3dmcXRfTUM0LVBBR0ZRV2NZa0FhQmhsUllxbkU4YzllcFo4UHBpZjZNaWpTbzd0X09Ra1MxRnpTX2FVTmptU2V0MDRYT3pkN0U4NGZuZndBQVdGUnpXS3lPYUJTa2w3b01wZENOQVAyQUJOYlUxVTUydGdISThpcVFGNFNELXZEN2Ftc0lsOHZPRXVrUjNjWU5qMlZ3R1lFSnBmcFVN?oc=5",
+    "sumber": "CaraPandang"
+  },
+  {
     "judul": "Fortytwo Hadirkan Laser Blue untuk Performa GPU Lebih Baik",
     "kategori": "Software",
     "ringkasan": "Fortytwo merilis pembaruan Laser Blue yang diklaim meningkatkan efisiensi token dan optimasi kartu grafis.",
@@ -158,85 +238,5 @@
     "img": "",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMXhSV3JDOXpNY18tVzlsRmFJZE5uLVpUV05oMDUteWhqQzB5UEw0UUtBdzZfV1R1ZVBEZlNYb2dtM2tQWWd5TXNwRTBtd0docWJWVzFHNEYyUTlPRHVtMlBoNlotMkh2NmRTQVFReTJEVGx0Qkk5bXZlOS1POGUzdlBTVjlPQ0t2cWFQS05TaXg4NXpmY0Utcy02VTFabHJOVEZyWU1ITGdnTnU0Sm1MODJ30gG0AUFVX3lxTE8wM2Y0cXV1dnd6dVFVaHNNRW16dnlhaDhVbWVOS0VYY24ybTlLRDlMWUxmS1N5RFFDVm4zSmljZWpTLUFqWi1aY0hBcmx4c3JBMkxKeEVaVEw4MFduUU5KYTQxbGJPRXR6Ui1Ca2x4YmpfVDVwNGdjOHBhLV9OZ01MQVF4Yk40UTdLODJUU1d2eWQ3ZGR0X1A5UVZiRVJNQVdmQWdVUmJrS05BSzdIdVBBYVdnRA?oc=5",
     "sumber": "JPNN.com"
-  },
-  {
-    "judul": "AI Camp Digelar, Kader IMM Didorong Manfaatkan Kecerdasan Buatan Secara Kritis",
-    "kategori": "AI",
-    "ringkasan": "Kegiatan AI Camp di Jakarta bertujuan mendorong para kader IMM untuk menggunakan teknologi kecerdasan buatan dengan pemahaman mendalam dan kritis.",
-    "tanggal": "2026-12-22",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeTcyamNfeXNnNVlOQk1tTXFkem55SEYxeEI0M3ZaSzROdUZTTzB0ems5Ti1OM1FKOVYzNXc4ZlgzNFZiTlZlUTBLblgwSzk0NnNhY0xXbGxTeU1jQ21uQWxUcXNiX2ZGZFRNNW44OW9rMlFmTDVTS29kNE4zbnhjSnpYMjNTdlNUUWNOSkFWYzVzYzlZQWk4?oc=5",
-    "sumber": "PWMU.CO"
-  },
-  {
-    "judul": "Akun Identitas Kependudukan Digital Kini Terbatas Hanya untuk Satu Perangkat Ponsel",
-    "kategori": "Software",
-    "ringkasan": "Pengguna akun Identitas Kependudukan Digital (IKD) kini hanya dapat mengaktifkannya pada satu ponsel. Perubahan perangkat memerlukan proses di kantor Dukcapil.",
-    "tanggal": "2026-12-22",
-    "baca": 2,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb0M3V1VqZVdmZWphRVpTUGdyNlByeENzZl9pNExzOEhhNUFhMDBWdExENzJhOGR6dEgtTXV6SmpucEN4V25FbUxWZkp1ZDFuWU5zZm9aOEI2WEt0VE1EcDBxdWI4dmhjRWk2Y1hpb0xPSEhNSm90QTJUMm9IS0pjSGRIb2NqZTYyRnc?oc=5",
-    "sumber": "gadget.qoo10.co.id"
-  },
-  {
-    "judul": "STPN Perkaya Pengetahuan Taruna dengan Teknologi Drone LiDAR dan Pemindai Laser 3D",
-    "kategori": "Gadget",
-    "ringkasan": "Sekolah Tinggi Pertanahan Nasional (STPN) memperkenalkan teknologi drone LiDAR dan pemindai laser 3D kepada para tarunanya.",
-    "tanggal": "2026-12-22",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOGItcDB5Qnp4MzFXM1BTeS1JdlNCTjhURXpkN01xam56SE45Ujl3QzVKanpxbUVsWHI4UU1JWGZMd3hRb09iLXpkaXRSczBVLUJwSXFKZ3JiakVWdUQySEk1dWtDNGxKREpQM095V0dLMF9nNnFvNFJvREVTSjNZTVZCNUZWNWxMSnNMOGl6QVFZVlpSR3JsRXRB0gGfAUFVX3lxTE14RTFMWURvQXJuNmlBWXZ1WnM3SFV6TXNwa19HUTdPY1A3RE1EMmNIbDcwcC1qMkk3ZGsyY3lqeVFvVWF6VU9HNzBZSW1fRlRtd29tUEstTERJRVJucG5OQVdSR0xsN3lhNzdlSTh3N1BYbm1hUlBDblBZRFowZFc2SEpvS1VqUThRNG81OVlYT1ZtaUQteFFSeGlEd3VCVQ?oc=5",
-    "sumber": "jatimnow.com"
-  },
-  {
-    "judul": "skip",
-    "kategori": "AI",
-    "ringkasan": "skip",
-    "tanggal": "2026-12-22",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY21VX3BLQVJBa1hIWUxtSHV5UHE3QXFObGZadE1XdVFzNUdLcEk0Y2NvUjloTnZaT1BWdHBRUUZLa2ozenlfTXpCSE9aUnc4c2JrY2R0YlFJX1RvbzQyTDlWa0dma191UWhPVDNxTkNIcEdINmxadDlVaGh0WFNybzhiRV84aVA5dDh5ak5mR2RFNWUyMXgwa0s1cE4xdFc1dS1vY2UwMjRzWmRUV2RTWWx0MkQ1aXJWVGpkZXpLSmVYcHllTjZBZ2dsQTTSAdIBQVVfeXFMTlFZd1M5UU15Q29NMTM2VVl6RktlS3hvRk1ycGwyUUhYd0hBUC1VdEJrZ181d1FXWkE5MDIweVlFNkIxU1pYdGJ1aTNMU1plSkJaT24tMlBEWVgtZHZzeWo0QlYyZ0tJZzBQczlSRlBvWEU1Q2FkbXpOMGpzamQtYTVnS3BRRzRTQkp1X1gyd2phcUdTQTB5aXN2aExUbndHSTBCdjBfcGwxX2pMTW5pVjBwb04tdXZ1MjlWS3ZGbmF6QjBnZ1JxekNSOU9HQjdQb2tn?oc=5",
-    "sumber": "Warta Ekonomi"
-  },
-  {
-    "judul": "skip",
-    "kategori": "AI",
-    "ringkasan": "skip",
-    "tanggal": "2026-12-22",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa2piQ1FzZno3b3QzY200YWFTblpOeHlYMl96anlkTTh1QnFyRDdwaTVlNHNDTERQVlZqMVJBYnltMlp0MkxHdnh3cnFsaEhkcDdvRFdJMGxVeURRektaTk9UNE9SWU04enhkckNHUDlYY1VTTXVXVGh2QlJCam9pRFRLUF9naTlMSzA2TjdWVVFIQUVtVkFpZ0Q3bmxFQWNpbFJRN2pyZ0F5UWhDUWJ1cmw3eTRzalVGTm81VHJiTFpvbk5XYTEzUl9oVWlUejdvbE5vZ1RYQXlQUQ?oc=5",
-    "sumber": "Kompasiana.com"
-  },
-  {
-    "judul": "skip",
-    "kategori": "AI",
-    "ringkasan": "skip",
-    "tanggal": "2026-12-22",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZzRFMUgyNVZ6RE54ZmUyaF9ZUmkxTXlUMURlendCM0VEakpWdUJyUDhfaG9BVHJibExXZWxiNHl6NGRRclNxZE1DVWd5SnN3S0k2Z19jeFpCNjRKblhMSFJOb2pxTGR4ajVBcE10dGk3aUFMNXJ6UGlRd29UdzVXVHltMTFYZkNZNmVHTWRDcC1Zdk1tclRLaUNHdFJwVE1wZmU3X0Q1N2ttTVotYWJRVU5Xck90ZGRSelNldHVRRzBhQnlwTk0tekFoRm0wemtpS1E?oc=5",
-    "sumber": "Fakultas Ilmu Pendidikan UNESA"
-  },
-  {
-    "judul": "Smartphone Andalan Keuangan, Namun Masih Ada Celah Keamanan yang Mengkhawatirkan",
-    "kategori": "Keamanan",
-    "ringkasan": "Meskipun smartphone menjadi alat utama transaksi keuangan, kekhawatiran mengenai potensi masalah keamanan data masih menjadi perhatian utama.",
-    "tanggal": "2026-12-22",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZXFGQ3RaZkp0czZLM19mMngyWkFweWZXeGhfWGx5YXVMSVMxQm1QRU5CZVdrYlBqd2xxZ3RVUE5BT1k5b3lYLV9Fa01fOGxRUWtna0RDTHFhZURncW9yRFJTNXNPTXJVRV9kc08yWm04aV96bGx0ZFJCWGVhZTRFUVNram5LNXVDME9yVVZ3SmhlZldpWmF5RA?oc=5",
-    "sumber": "Head Topics"
-  },
-  {
-    "judul": "BGN Pastikan Pengadaan Sistem CCTV dan AI untuk Dapur MBG",
-    "kategori": "AI",
-    "ringkasan": "BGN mengonfirmasi kelancaran pengadaan sistem CCTV dan kecerdasan buatan yang akan diintegrasikan pada dapur MBG.",
-    "tanggal": "2026-12-22",
-    "baca": 2,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVF9ibkZPZDRWNmZ0TEJYSnBuNUxjYUFHbExkdjltUzBsdnJnNmpqaFJTNTgtQ3FyenlaakxCb0pNWWFkOFBMcTNRM2djcjE5dE1EWm12NU1BeC1oRmx3VnV4YjdRMkd4OFNWYlF6NGUySFhNVm5wR3Y5TjZwLXBKRjJsNEowaUcySFplVUo4X3FWUnlPSmtyT0JyZDZBSFc2Q2cyclZKcFZ4VXl4amNaWXVtejgxWFJ6M1gzSklB?oc=5",
-    "sumber": "RM.ID"
   }
 ]
