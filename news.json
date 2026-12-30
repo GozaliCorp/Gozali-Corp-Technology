@@ -1,5 +1,65 @@
 [
   {
+    "judul": "Medan Manfaatkan AI untuk Layanan Aduan Warga Lewat WhatsApp",
+    "kategori": "AI",
+    "ringkasan": "Pemerintah Kota Medan kini menggunakan kecerdasan buatan untuk memproses keluhan warga yang masuk melalui WhatsApp.",
+    "tanggal": "2026-12-30",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTBsYnJfSGctbXRIWmhmbWswcjJONEl6RmtZSkpaUEhoNFJ3el9mLTNnYWJ6bVIzT3lNbFVhbTdjcENuVXR5Z1FjWHFZN2lEZVRPaUFqTlVsNWVaeHlkYkhfWENweVVlRm1nSThONThOVTlFQzF2R1VDdVlXTExWM1F6MHdYNF9DWDV2WHJJalJhVWw3cXdkVV9UOXgwUVZNYWt6c2YxU3VjRkpVWE50amc4a3NlSG5u?oc=5",
+    "sumber": "republika.co.id"
+  },
+  {
+    "judul": "DPR Minta Bank BUMN Tingkatkan Keamanan Siber Jelang Libur Akhir Tahun",
+    "kategori": "Keamanan",
+    "ringkasan": "Dewan Perwakilan Rakyat mendesak himpunan bank milik negara untuk memperkuat perlindungan siber selama periode libur Natal dan Tahun Baru.",
+    "tanggal": "2026-12-30",
+    "baca": 2,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbVQ0N2NyMVYtWDQ3WHR5SllXQ2NlYXVMQ0hwejluTlJlaWpabldtOFB6bUZzU2ZGc2xTcDQ2aktURHJjMUpIZmxJNVZZelRwSHhUNjFsUGFMTGEtU1dNT0F0YWVBNFNmVmlpMXNoYVNmQWF1OXlIWF9GWmd2RWktY2lYRTlFX2Q0VlFUb25MNUpMRHM1NWNaenVWMHZYZw?oc=5",
+    "sumber": "Seputar Sumut"
+  },
+  {
+    "judul": "Atasi Kecanduan Scrolling Ponsel dengan Lima Tips Jitu",
+    "kategori": "Software",
+    "ringkasan": "Lima strategi efektif ditawarkan untuk membantu anak muda mengendalikan kebiasaan scrolling ponsel yang berlebihan dan merugikan.",
+    "tanggal": "2026-12-30",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZVJEZkM3Und2Y2VYWVprMnQ3MmFrYnduLWZVaXQzWW5zbUJKd3FycmM5dkNvRy1rckhvRXpaOVc0Tl9GLTJTT3V0UHFERkM0OV9TMEJTQVdJVjhKcnpCNzFJaUVGQU9uTTNVbUtlc2k2eDQ3SEZSb3FSajlETERRVndiNGNRTW9tanRiVVVsaVRGaGRfUWVzTURRdzlkNWZGSFd0MWUtemNOcUJWNGUwMXd3WVhtX1BSMjRFVFYtTdIBvwFBVV95cUxPZVJEZkM3Und2Y2VYWVprMnQ3MmFrYnduLWZVaXQzWW5zbUJKd3FycmM5dkNvRy1rckhvRXpaOVc0Tl9GLTJTT3V0UHFERkM0OV9TMEJTQVdJVjhKcnpCNzFJaUVGQU9uTTNVbUtlc2k2eDQ3SEZSb3FSajlETERRVndiNGNRTW9tanRiVVVsaVRGaGRfUWVzTURRdzlkNWZGSFd0MWUtemNOcUJWNGUwMXd3WVhtX1BSMjRFVFYtTQ?oc=5",
+    "sumber": "Inforadar.id"
+  },
+  {
+    "judul": "Penghargaan Diberikan untuk Bisnis Berkelanjutan Berbasis Teknologi",
+    "kategori": "Startup",
+    "ringkasan": "Sebuah penghargaan diberikan kepada perusahaan yang berhasil mengintegrasikan teknologi untuk mendorong praktik bisnis yang ramah lingkungan.",
+    "tanggal": "2026-12-30",
+    "baca": 2,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRW10V0FFbk5ZUUFTbzQ3dTQxUVJZSFFxa0lvY1QzRnJCVmNjdWdEM0RnVXdfS3RHdGRmdGRHOGtMYjJOYVdOeFhOUVBpeXdDM1BtNk9QLVJ3b2piQ0N5QnBIcjlBUkdYWjVBaVh3cmw2YThzWTRJNE9Kcm9OV3YtQ3BWQTlhanFvMTEtaDJPMkFmSVVrNVhNYlFHb200c3c?oc=5",
+    "sumber": "Vietnam.vn"
+  },
+  {
+    "judul": "Kerentanan Keamanan VMware vCenter Terus Dieksploitasi Meski Ada Patch",
+    "kategori": "Keamanan",
+    "ringkasan": "Celah keamanan pada VMware vCenter masih menjadi sasaran serangan, bahkan setelah pembaruan keamanan November dirilis.",
+    "tanggal": "2026-12-30",
+    "baca": 3,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSXFPNk1wUUdFUFR4eDRaVEF6bDVCdHB5RXROVEVTRjBQUVdhQnl0dGtmMjdKdDRGaXhsMVRwVU10a0FhZHl0LUpRMFViQXpPS2lMazQ4T2s3bGxudkZUSUhlUEdyXzlOMzRBVWx6T2ZWcXlHVEh5UUxqVHpJMkc1YXg4YlBUNVJqb2ZqbUdoWGRFTnExQ3c5Rlhn?oc=5",
+    "sumber": "Pasquale Pillitteri"
+  },
+  {
+    "judul": "Situs Parlemen Prancis Lumpuh Akibat Serangan Peretasan",
+    "kategori": "Keamanan",
+    "ringkasan": "Situs web Majelis Nasional Prancis mengalami kelumpuhan setelah menjadi target serangan siber yang berhasil.",
+    "tanggal": "2026-12-30",
+    "baca": 2,
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ0hSd3dnd2VCTmdJamRfc0NtUFNMZkh0U0ZsWTM5UTNjZ3hka0JWaXF0X0pKQXBKRUFEVkVhUWZHSW9rR3ZUMnZkSHJHLVlCSEU3Y1hFVGFTT2pvWEJEN1pwN25qeGF4N0s1LTdCSXprcTdlM2pvdjRiRHAwNjVfZTVOWnM1M1VkdmtNd2VnajY1TldEbW9oQlNRLTA?oc=5",
+    "sumber": "Pasquale Pillitteri"
+  },
+  {
     "judul": "HONOR X6f Hadir dengan Inovasi Dua Layar dalam Satu Perangkat",
     "kategori": "Gadget",
     "ringkasan": "HONOR X6f resmi diluncurkan dengan fitur unik dua layar dalam satu ponsel, menawarkan pengalaman baru bagi pengguna.",
@@ -178,65 +238,5 @@
     "img": "",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd00zYXhvejdvdEE1ZWpOeHYwZFRzQ3FGUXFpWHR5YzhpbF9CcERxZjF4Ulg0VWMwZEp0NXVmYW81SjdKVDFIZ0dyVHJKck54ekRhbkVpWDNQR08zSE1aU2VyTHV3WHlKWWtfdGlvTEctc3R1OVNIZ2dBc2VGdnpLYWczRQ?oc=5",
     "sumber": "Salingka Media"
-  },
-  {
-    "judul": "Teknologi Pengawasan Truk ODOL Mulai 2027",
-    "kategori": "Software",
-    "ringkasan": "Teknologi akan menjadi instrumen penting dalam pengawasan truk kelebihan muatan (ODOL) yang rencananya akan diterapkan mulai tahun 2027.",
-    "tanggal": "2026-12-29",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaXVHTS1pdU45RDZlRjc5V0l5RGV5UzlPQk1mTHFKOEgyS3NBWTJUeEV1RmdQSnU2LUtVTHNiWF9pSmFOblozMHFZQjdQd1lzUFk3UzRnRERvekRoUWdaVHNoTi1HTHdpY25rUWVPblR3X0N5a2dleXMzN01mUTg1eUVFNFp2NUdDdWZzdjhCZnBONWVjbmxFdTFsYnZ6a2tOcU4xdFphaDZNRms?oc=5",
-    "sumber": "NusantaraTV"
-  },
-  {
-    "judul": "Ahli Tekankan Pentingnya Uji Coba Berulang untuk AI",
-    "kategori": "AI",
-    "ringkasan": "Para ahli menekankan bahwa pengembangan kecerdasan buatan memerlukan proses pengujian dan evaluasi yang berkelanjutan.",
-    "tanggal": "2026-12-29",
-    "baca": 2,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN3lacFdzY1lkNFNQWkRkX1hCMXpHQUE1N2k3OExLNWFvUFdLaXo1RmJUQlZmdTUyNXNNLVZZWUg0Y0Zyb01aX0o2QTdKUmNENEhCUm5xblBhM1RiVVYyc1J2eVZDTFBuM05YcVp3Z3gwdVNaZkluMUdmX2NWUkEtS21WWjBDVS1tQlQyNldLQnrSAZMBQVVfeXFMTlNGcGZVSzJXUnFPYlB4MzVNeFQyMmlaS2g4SDRBbXNkUTZxV3ZuYXUtM2VmSUk5M19uZHJ6THNCdXM0dndfelQ5UndheS1SRHhkOVZyWmRpTG4wTmtnYUFHcklrWnVXdE9KNWpIc3JYbkhzeHIzeFVibkNWOGVSazc4eUIzX0xpVWNoczFnUjdXZVQw?oc=5",
-    "sumber": "ANTARA News"
-  },
-  {
-    "judul": "Maybank Indonesia Batasi Layanan Digital Akibat Insiden Siber",
-    "kategori": "Keamanan",
-    "ringkasan": "Menyusul insiden siber di Singapura, Maybank Indonesia membatasi layanan digitalnya, termasuk menghentikan sementara akses M2U ID Web.",
-    "tanggal": "2026-12-29",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNY2xnd0VSRlBDTlZucTE2NVduSzJ2WHJPaEpiSm5vaTRMdjl2blhPMFRoSUVDTEtJY0R5RS01Y3FYZG1iUnMzSGpSWkFfdmhxTi02Z0tXSlA1WXMxZ1BfTDVGUnVIaEpNRjd4RUU2VnBxcF9kV2NJaXhMdlJFSEdpd1RFVXg4M0c0V1Z2YmtlVFVuS2poOFpFRXRaWFJ6X3VvaWJYamJSaDVqZDQyRnNhaWpIbWg1UnBqTnh4SmJQc3hqYTlKakp1ZHhmS3ZtOGlFenZVY2ROVWdxdw?oc=5",
-    "sumber": "Akurat Sumut"
-  },
-  {
-    "judul": "Aplikasi AI Tipsy Tiongkok Raih Valuasi Miliaran Dolar",
-    "kategori": "AI",
-    "ringkasan": "Aplikasi kecerdasan buatan asal Tiongkok, Tipsy, berhasil melipatgandakan valuasinya hingga mencapai lebih dari satu miliar dolar AS.",
-    "tanggal": "2026-12-29",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcXBLekMyY243UHJiNXQ5V3RyMkY0bklnTDlOcld2ZjJfUlVvNERhcGxLZDIzMUdnNGdkUjRVVjQ4QkhIbExrVzJDTXhBLVdzazZmbGtmU1pxVUk2LTBqT2hpSkFRRmhTTEVRcW5DTUNhMEhVdGctaFNLaFRHcm5nMUc5a2s3dmJkeFZMNjZUMmJOQ2paUUNSUy1Jei03aVNUWEZrQjJiZFd1S2E4T0t0OHcyRnBlVHpwdmFMa0tWaTdhUQ?oc=5",
-    "sumber": "Investing.com Indonesia"
-  },
-  {
-    "judul": "LG Electronics Berikan Bantuan Mesin Cuci untuk Guru Inspiratif",
-    "kategori": "Gadget",
-    "ringkasan": "LG Electronics membagikan 36 unit mesin cuci kepada para guru inspiratif di berbagai wilayah Indonesia sebagai bentuk apresiasi.",
-    "tanggal": "2026-12-29",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeDZmSUJBV1I3bTJJeFItMnpxQnFQY2ptcUg2MjNtUnhyNUtNRVhOaGNYMHRNRFhtRUhlejdWN0R0OFhjdUMtMHpLeVN4YmRkX3dTMWpyd3M3RVJqQnAtTk5aQk9LUmtNcWZDR2ZIQXNxYXk1Z0lFRVRob29Dc2ZQXzNBeEU1ak82TlFldi1CYUJrUllPc0E?oc=5",
-    "sumber": "RealEstat.id"
-  },
-  {
-    "judul": "Audit AI Ungkap Kecurangan Jurnal, Situs Harvard dan Springer Nature Terkena Dampak",
-    "kategori": "AI",
-    "ringkasan": "Audit kecerdasan buatan mengungkap dugaan kecurangan dalam ribuan publikasi ilmiah. Akibatnya, situs web penerbit ternama seperti Harvard dan Springer Nature dilaporkan tidak dapat diakses.",
-    "tanggal": "2026-12-28",
-    "baca": 3,
-    "img": "",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONm5KVHZQb3h1dmJaWnZYTWJtd0UweERpUU5JV1VwVHYzcm1NZGVMYjJzblB6c0JrQzJjVW1MREw1aFhEMHB1R0Q2SkJDNU8yTmNkR0N3VlNQaVVGeHRoN2pRNkF1aTVRaks4eGRyUTBJREI4NXdfX2RGMlhPS3Q4LVhvb3pkNXNBcnBBRUhqZ2ZoUkFEUElEVk0td1ZOaWxPQ1ZCOHBJdFhyS2tvQ1RDNEh5QmFQNUZzZjdPTUl6blJXWU1FZnBYekJTQkt2V0loalBUUzNTbHp0dw?oc=5",
-    "sumber": "Cryptowave"
   }
 ]
